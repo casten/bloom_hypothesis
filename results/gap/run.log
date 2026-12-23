@@ -1,0 +1,316 @@
+== Mon Dec 21 12:46:28 AM PST 2026  mode=rocm  model=gap  cores=32
+== GPU checks
+   crw-rw----+ 1 root render 226, 128 Dec 20 22:56 /dev/dri/renderD128
+   crw-rw----+ 1 root render 509,   0 Dec 20 22:56 /dev/kfd
+torch 2.15.0+rocm10.2.0 | GPU: AMD Radeon 8060S Graphics
+== AMD PyTorch already installed and GPU works
+== torch 2.15.0+rocm10.2.0
+== ready: transformer_lens  | torch 2.15.0+rocm10.2.0
+== running gap on rocm (GPT-2 on GPU: ~1 min; margins: ~3 min; margins2: ~20 min; gptq: ~10-20 min; Gemma 2 2B on GPU: roughly 15-20 min)
+Input Notebook:  threshold_gap.ipynb
+Output Notebook: results/gap/bloom_results.ipynb
+Executing:   0%|          | 0/10 [00:00<?, ?cell/s][IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Executing notebook with kernel: python3
+Executing Cell 1---------------------------------------
+Ending Cell 1------------------------------------------
+Executing:  10%|█         | 1/10 [00:00<00:03,  2.45cell/s]Executing Cell 2---------------------------------------
+/home/casten/projects/bloom-filter-test/.venv/lib/python3.14/site-packages/tqdm/auto.py:21: TqdmWarning: IProgress not found. Please update jupyter and ipywidgets. See https://ipywidgets.readthedocs.io/en/stable/user_install.html
+  from .autonotebook import tqdm as notebook_tqdm
+
+[  0.0 min] device cuda | batch 4 | pause 10 ms
+
+Ending Cell 2------------------------------------------
+Executing:  20%|██        | 2/10 [00:02<00:13,  1.67s/cell]Executing Cell 3---------------------------------------
+[  0.0 min] helpers ready
+
+Ending Cell 3------------------------------------------
+Executing:  30%|███       | 3/10 [00:04<00:10,  1.47s/cell]Executing Cell 4---------------------------------------
+Ending Cell 4------------------------------------------
+Executing Cell 5---------------------------------------
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 148/148 [00:00<00:00, 23067.89it/s]
+
+
+Loaded pretrained model gpt2-small into HookedTransformer
+
+[  0.1 min] GPT-2: 160 documents
+
+[  0.1 min] A GPT-2 res-jb         blocks.0.hook_resid_pre            gap ratio  2.89   per token within 10%: on     1.74  off   920.17  L0   15.4
+
+[  0.2 min] A GPT-2 res-jb         blocks.1.hook_resid_pre            gap ratio  0.27   per token within 10%: on     1.73  off   540.17  L0   17.3
+
+[  0.2 min] A GPT-2 res-jb         blocks.2.hook_resid_pre            gap ratio  0.16   per token within 10%: on     2.13  off   301.11  L0   21.1
+
+[  0.3 min] A GPT-2 res-jb         blocks.3.hook_resid_pre            gap ratio  0.10   per token within 10%: on     3.03  off    84.03  L0   28.9
+
+[  0.3 min] A GPT-2 res-jb         blocks.4.hook_resid_pre            gap ratio  0.18   per token within 10%: on     3.91  off    20.05  L0   37.3
+
+[  0.4 min] A GPT-2 res-jb         blocks.5.hook_resid_pre            gap ratio  0.44   per token within 10%: on     5.09  off     9.44  L0   48.9
+
+[  0.5 min] A GPT-2 res-jb         blocks.6.hook_resid_pre            gap ratio  0.83   per token within 10%: on     5.90  off     8.19  L0   56.4
+
+[  0.5 min] A GPT-2 res-jb         blocks.7.hook_resid_pre            gap ratio  0.97   per token within 10%: on     6.66  off     8.79  L0   63.9
+
+[  0.6 min] A GPT-2 res-jb         blocks.8.hook_resid_pre            gap ratio  1.05   per token within 10%: on     7.50  off     9.33  L0   71.3
+
+[  0.7 min] A GPT-2 res-jb         blocks.9.hook_resid_pre            gap ratio  1.05   per token within 10%: on     7.99  off     9.81  L0   75.9
+
+[  0.7 min] A GPT-2 res-jb         blocks.10.hook_resid_pre           gap ratio  1.06   per token within 10%: on     6.12  off     7.60  L0   57.8
+
+[  0.8 min] A GPT-2 res-jb         blocks.11.hook_resid_pre           gap ratio  1.03   per token within 10%: on     6.63  off     8.16  L0   62.2
+
+[  0.9 min] A GPT-2 res-jb         blocks.11.hook_resid_post          gap ratio  1.02   per token within 10%: on     7.96  off     9.62  L0   75.5
+
+[  0.9 min] B GPT-2 L8 width       768 features                       gap ratio  1.00   per token within 10%: on     5.04  off     6.40  L0   39.3
+
+[  1.0 min] B GPT-2 L8 width       1536 features                      gap ratio  1.00   per token within 10%: on     5.57  off     6.91  L0   45.2
+
+[  1.0 min] B GPT-2 L8 width       3072 features                      gap ratio  1.00   per token within 10%: on     5.70  off     7.01  L0   48.1
+
+[  1.1 min] B GPT-2 L8 width       6144 features                      gap ratio  1.02   per token within 10%: on     5.61  off     6.93  L0   49.2
+
+[  1.1 min] B GPT-2 L8 width       12288 features                     gap ratio  1.03   per token within 10%: on     5.37  off     6.78  L0   48.8
+
+[  1.2 min] B GPT-2 L8 width       24576 features                     gap ratio  0.99   per token within 10%: on     4.92  off     6.57  L0   46.5
+
+[  1.3 min] B GPT-2 L8 width       49152 features                     gap ratio  0.37   per token within 10%: on     4.58  off     9.20  L0   45.7
+
+[  1.4 min] B GPT-2 L8 width       98304 features                     gap ratio  0.35   per token within 10%: on     4.59  off     8.44  L0   47.1
+
+[  1.5 min] C GPT-2 MLP neurons    layer 0                            gap ratio  1.00   per token within 10%: on    54.16  off    64.07
+
+[  1.5 min] C GPT-2 MLP neurons    layer 1                            gap ratio  1.01   per token within 10%: on   113.49  off   117.14
+
+[  1.5 min] C GPT-2 MLP neurons    layer 2                            gap ratio  1.01   per token within 10%: on    91.16  off   102.03
+
+[  1.5 min] C GPT-2 MLP neurons    layer 3                            gap ratio  1.01   per token within 10%: on    77.65  off    91.22
+
+[  1.6 min] C GPT-2 MLP neurons    layer 4                            gap ratio  1.00   per token within 10%: on    82.68  off    96.03
+
+[  1.6 min] C GPT-2 MLP neurons    layer 5                            gap ratio  1.00   per token within 10%: on    77.94  off    90.37
+
+[  1.6 min] C GPT-2 MLP neurons    layer 6                            gap ratio  1.00   per token within 10%: on    78.89  off    91.11
+
+[  1.7 min] C GPT-2 MLP neurons    layer 7                            gap ratio  1.00   per token within 10%: on    78.20  off    91.33
+
+[  1.7 min] C GPT-2 MLP neurons    layer 8                            gap ratio  1.00   per token within 10%: on    76.46  off    89.95
+
+[  1.8 min] C GPT-2 MLP neurons    layer 9                            gap ratio  1.00   per token within 10%: on    75.05  off    88.99
+
+[  1.8 min] C GPT-2 MLP neurons    layer 10                           gap ratio  1.00   per token within 10%: on    77.85  off    91.62
+
+[  1.9 min] C GPT-2 MLP neurons    layer 11                           gap ratio  1.00   per token within 10%: on    82.10  off    94.20
+
+Ending Cell 5------------------------------------------
+Executing:  50%|█████     | 5/10 [01:54<02:39, 31.81s/cell]Executing Cell 6---------------------------------------
+Ending Cell 6------------------------------------------
+Executing Cell 7---------------------------------------
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 288/288 [00:00<00:00, 22280.91it/s]
+
+
+Loaded pretrained model gemma-2-2b into HookedTransformer
+
+[  2.0 min] Gemma: 160 documents
+
+[  2.7 min] D Gemma L12 JumpReLU   width 16k, target L0 22            gap ratio  1.03   per token within 10%: on     5.11  off     9.19  L0   23.1
+
+[  3.6 min] D Gemma L12 JumpReLU   width 16k, target L0 41            gap ratio  0.99   per token within 10%: on    10.06  off    16.20  L0   43.5
+
+[  4.4 min] D Gemma L12 JumpReLU   width 16k, target L0 82            gap ratio  0.98   per token within 10%: on    20.48  off    32.54  L0   84.9
+
+[  5.2 min] D Gemma L12 JumpReLU   width 16k, target L0 176           gap ratio  1.00   per token within 10%: on    43.92  off    65.97  L0  185.3
+
+[  6.0 min] D Gemma L12 JumpReLU   width 16k, target L0 445           gap ratio  0.99   per token within 10%: on   101.56  off   133.93  L0  482.1
+
+[  7.0 min] D Gemma L12 JumpReLU   width 65k, target L0 21            gap ratio  1.03   per token within 10%: on     4.80  off     8.59  L0   21.9
+
+[  8.2 min] D Gemma L12 JumpReLU   width 65k, target L0 38            gap ratio  1.01   per token within 10%: on     8.92  off    15.26  L0   39.1
+
+[  9.6 min] D Gemma L12 JumpReLU   width 65k, target L0 72            gap ratio  0.99   per token within 10%: on    18.34  off    30.20  L0   76.0
+
+[ 11.0 min] D Gemma L12 JumpReLU   width 65k, target L0 141           gap ratio  0.99   per token within 10%: on    34.54  off    53.94  L0  143.3
+
+[ 12.2 min] D Gemma L12 JumpReLU   width 65k, target L0 297           gap ratio  1.00   per token within 10%: on    69.87  off   100.03  L0  312.1
+
+[ 12.7 min] D Gemma depth          layer 6, 16k canonical             gap ratio  0.94   per token within 10%: on    16.51  off    26.86  L0   76.8
+
+[ 14.0 min] D Gemma depth          layer 18, 16k canonical            gap ratio  0.98   per token within 10%: on    16.59  off    26.60  L0   75.2
+
+[ 14.4 min] D Gemma MLP gates      layer 6                            gap ratio  1.00   per token within 10%: on   250.26  off   285.11
+
+[ 15.3 min] D Gemma MLP gates      layer 12                           gap ratio  1.00   per token within 10%: on   298.26  off   325.64
+
+[ 16.5 min] D Gemma MLP gates      layer 18                           gap ratio  1.00   per token within 10%: on   212.30  off   247.67
+
+Ending Cell 7------------------------------------------
+Executing:  70%|███████   | 7/10 [16:31<10:41, 213.80s/cell]Executing Cell 8---------------------------------------
+Ending Cell 8------------------------------------------
+Executing Cell 9---------------------------------------
+group                  unit                                  gap    on<10%   off<10%   (per token)
+A GPT-2 res-jb         blocks.0.hook_resid_pre              2.89      1.74    920.17
+A GPT-2 res-jb         blocks.1.hook_resid_pre              0.27      1.73    540.17
+A GPT-2 res-jb         blocks.2.hook_resid_pre              0.16      2.13    301.11
+A GPT-2 res-jb         blocks.3.hook_resid_pre              0.10      3.03     84.03
+A GPT-2 res-jb         blocks.4.hook_resid_pre              0.18      3.91     20.05
+A GPT-2 res-jb         blocks.5.hook_resid_pre              0.44      5.09      9.44
+A GPT-2 res-jb         blocks.6.hook_resid_pre              0.83      5.90      8.19
+A GPT-2 res-jb         blocks.7.hook_resid_pre              0.97      6.66      8.79
+A GPT-2 res-jb         blocks.8.hook_resid_pre              1.05      7.50      9.33
+A GPT-2 res-jb         blocks.9.hook_resid_pre              1.05      7.99      9.81
+A GPT-2 res-jb         blocks.10.hook_resid_pre             1.06      6.12      7.60
+A GPT-2 res-jb         blocks.11.hook_resid_pre             1.03      6.63      8.16
+A GPT-2 res-jb         blocks.11.hook_resid_post            1.02      7.96      9.62
+B GPT-2 L8 width       768 features                         1.00      5.04      6.40
+B GPT-2 L8 width       1536 features                        1.00      5.57      6.91
+B GPT-2 L8 width       3072 features                        1.00      5.70      7.01
+B GPT-2 L8 width       6144 features                        1.02      5.61      6.93
+B GPT-2 L8 width       12288 features                       1.03      5.37      6.78
+B GPT-2 L8 width       24576 features                       0.99      4.92      6.57
+B GPT-2 L8 width       49152 features                       0.37      4.58      9.20
+B GPT-2 L8 width       98304 features                       0.35      4.59      8.44
+C GPT-2 MLP neurons    layer 0                              1.00     54.16     64.07
+C GPT-2 MLP neurons    layer 1                              1.01    113.49    117.14
+C GPT-2 MLP neurons    layer 2                              1.01     91.16    102.03
+C GPT-2 MLP neurons    layer 3                              1.01     77.65     91.22
+C GPT-2 MLP neurons    layer 4                              1.00     82.68     96.03
+C GPT-2 MLP neurons    layer 5                              1.00     77.94     90.37
+C GPT-2 MLP neurons    layer 6                              1.00     78.89     91.11
+C GPT-2 MLP neurons    layer 7                              1.00     78.20     91.33
+C GPT-2 MLP neurons    layer 8                              1.00     76.46     89.95
+C GPT-2 MLP neurons    layer 9                              1.00     75.05     88.99
+C GPT-2 MLP neurons    layer 10                             1.00     77.85     91.62
+C GPT-2 MLP neurons    layer 11                             1.00     82.10     94.20
+D Gemma L12 JumpReLU   width 16k, target L0 22              1.03      5.11      9.19
+D Gemma L12 JumpReLU   width 16k, target L0 41              0.99     10.06     16.20
+D Gemma L12 JumpReLU   width 16k, target L0 82              0.98     20.48     32.54
+D Gemma L12 JumpReLU   width 16k, target L0 176             1.00     43.92     65.97
+D Gemma L12 JumpReLU   width 16k, target L0 445             0.99    101.56    133.93
+D Gemma L12 JumpReLU   width 65k, target L0 21              1.03      4.80      8.59
+D Gemma L12 JumpReLU   width 65k, target L0 38              1.01      8.92     15.26
+D Gemma L12 JumpReLU   width 65k, target L0 72              0.99     18.34     30.20
+D Gemma L12 JumpReLU   width 65k, target L0 141             0.99     34.54     53.94
+D Gemma L12 JumpReLU   width 65k, target L0 297             1.00     69.87    100.03
+D Gemma depth          layer 6, 16k canonical               0.94     16.51     26.86
+D Gemma depth          layer 18, 16k canonical              0.98     16.59     26.60
+D Gemma MLP gates      layer 6                              1.00    250.26    285.11
+D Gemma MLP gates      layer 12                             1.00    298.26    325.64
+D Gemma MLP gates      layer 18                             1.00    212.30    247.67
+
+gap ratio: ~1.0 smooth crossing (up to ~1.2-1.3 on very thin tails); below ~0.8 = values avoid the threshold
+A GPT-2 res-jb         median gap  0.97  (range 0.10-2.89)
+B GPT-2 L8 width       median gap  1.00  (range 0.35-1.03)
+C GPT-2 MLP neurons    median gap  1.00  (range 1.00-1.01)
+D Gemma L12 JumpReLU   median gap  0.99  (range 0.98-1.03)
+D Gemma depth          median gap  0.96  (range 0.94-0.98)
+D Gemma MLP gates      median gap  1.00  (range 1.00-1.00)
+
+<Figure size 2520x360 with 6 Axes>
+[ 16.5 min] densities saved to /home/casten/projects/bloom-filter-test/results/gap/densities.npz
+
+[ 16.5 min] done
+
+Ending Cell 9------------------------------------------
+Executing:  90%|█████████ | 9/10 [16:32<02:10, 130.56s/cell]Executing Cell 10--------------------------------------
+Ending Cell 10-----------------------------------------
+Executing: 100%|██████████| 10/10 [16:35<00:00, 99.54s/cell]
+[  1.4 min] B GPT-2 L8 width       98304 features                     gap ratio  0.35   per token within 10%: on     4.59  off     8.44  L0   47.1
+[  1.5 min] C GPT-2 MLP neurons    layer 0                            gap ratio  1.00   per token within 10%: on    54.16  off    64.07
+[  1.5 min] C GPT-2 MLP neurons    layer 1                            gap ratio  1.01   per token within 10%: on   113.49  off   117.14
+[  1.5 min] C GPT-2 MLP neurons    layer 2                            gap ratio  1.01   per token within 10%: on    91.16  off   102.03
+[  1.5 min] C GPT-2 MLP neurons    layer 3                            gap ratio  1.01   per token within 10%: on    77.65  off    91.22
+[  1.6 min] C GPT-2 MLP neurons    layer 4                            gap ratio  1.00   per token within 10%: on    82.68  off    96.03
+[  1.6 min] C GPT-2 MLP neurons    layer 5                            gap ratio  1.00   per token within 10%: on    77.94  off    90.37
+[  1.6 min] C GPT-2 MLP neurons    layer 6                            gap ratio  1.00   per token within 10%: on    78.89  off    91.11
+[  1.7 min] C GPT-2 MLP neurons    layer 7                            gap ratio  1.00   per token within 10%: on    78.20  off    91.33
+[  1.7 min] C GPT-2 MLP neurons    layer 8                            gap ratio  1.00   per token within 10%: on    76.46  off    89.95
+[  1.8 min] C GPT-2 MLP neurons    layer 9                            gap ratio  1.00   per token within 10%: on    75.05  off    88.99
+[  1.8 min] C GPT-2 MLP neurons    layer 10                           gap ratio  1.00   per token within 10%: on    77.85  off    91.62
+[  1.9 min] C GPT-2 MLP neurons    layer 11                           gap ratio  1.00   per token within 10%: on    82.10  off    94.20
+
+## D. Gemma 2 2B (Gemma Scope, JumpReLU)
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 288/288 [00:00<00:00, 22280.91it/s]
+
+Loaded pretrained model gemma-2-2b into HookedTransformer
+[  2.0 min] Gemma: 160 documents
+[  2.7 min] D Gemma L12 JumpReLU   width 16k, target L0 22            gap ratio  1.03   per token within 10%: on     5.11  off     9.19  L0   23.1
+[  3.6 min] D Gemma L12 JumpReLU   width 16k, target L0 41            gap ratio  0.99   per token within 10%: on    10.06  off    16.20  L0   43.5
+[  4.4 min] D Gemma L12 JumpReLU   width 16k, target L0 82            gap ratio  0.98   per token within 10%: on    20.48  off    32.54  L0   84.9
+[  5.2 min] D Gemma L12 JumpReLU   width 16k, target L0 176           gap ratio  1.00   per token within 10%: on    43.92  off    65.97  L0  185.3
+[  6.0 min] D Gemma L12 JumpReLU   width 16k, target L0 445           gap ratio  0.99   per token within 10%: on   101.56  off   133.93  L0  482.1
+[  7.0 min] D Gemma L12 JumpReLU   width 65k, target L0 21            gap ratio  1.03   per token within 10%: on     4.80  off     8.59  L0   21.9
+[  8.2 min] D Gemma L12 JumpReLU   width 65k, target L0 38            gap ratio  1.01   per token within 10%: on     8.92  off    15.26  L0   39.1
+[  9.6 min] D Gemma L12 JumpReLU   width 65k, target L0 72            gap ratio  0.99   per token within 10%: on    18.34  off    30.20  L0   76.0
+[ 11.0 min] D Gemma L12 JumpReLU   width 65k, target L0 141           gap ratio  0.99   per token within 10%: on    34.54  off    53.94  L0  143.3
+[ 12.2 min] D Gemma L12 JumpReLU   width 65k, target L0 297           gap ratio  1.00   per token within 10%: on    69.87  off   100.03  L0  312.1
+[ 12.7 min] D Gemma depth          layer 6, 16k canonical             gap ratio  0.94   per token within 10%: on    16.51  off    26.86  L0   76.8
+[ 14.0 min] D Gemma depth          layer 18, 16k canonical            gap ratio  0.98   per token within 10%: on    16.59  off    26.60  L0   75.2
+[ 14.4 min] D Gemma MLP gates      layer 6                            gap ratio  1.00   per token within 10%: on   250.26  off   285.11
+[ 15.3 min] D Gemma MLP gates      layer 12                           gap ratio  1.00   per token within 10%: on   298.26  off   325.64
+[ 16.5 min] D Gemma MLP gates      layer 18                           gap ratio  1.00   per token within 10%: on   212.30  off   247.67
+
+## Results
+group                  unit                                  gap    on<10%   off<10%   (per token)
+A GPT-2 res-jb         blocks.0.hook_resid_pre              2.89      1.74    920.17
+A GPT-2 res-jb         blocks.1.hook_resid_pre              0.27      1.73    540.17
+A GPT-2 res-jb         blocks.2.hook_resid_pre              0.16      2.13    301.11
+A GPT-2 res-jb         blocks.3.hook_resid_pre              0.10      3.03     84.03
+A GPT-2 res-jb         blocks.4.hook_resid_pre              0.18      3.91     20.05
+A GPT-2 res-jb         blocks.5.hook_resid_pre              0.44      5.09      9.44
+A GPT-2 res-jb         blocks.6.hook_resid_pre              0.83      5.90      8.19
+A GPT-2 res-jb         blocks.7.hook_resid_pre              0.97      6.66      8.79
+A GPT-2 res-jb         blocks.8.hook_resid_pre              1.05      7.50      9.33
+A GPT-2 res-jb         blocks.9.hook_resid_pre              1.05      7.99      9.81
+A GPT-2 res-jb         blocks.10.hook_resid_pre             1.06      6.12      7.60
+A GPT-2 res-jb         blocks.11.hook_resid_pre             1.03      6.63      8.16
+A GPT-2 res-jb         blocks.11.hook_resid_post            1.02      7.96      9.62
+B GPT-2 L8 width       768 features                         1.00      5.04      6.40
+B GPT-2 L8 width       1536 features                        1.00      5.57      6.91
+B GPT-2 L8 width       3072 features                        1.00      5.70      7.01
+B GPT-2 L8 width       6144 features                        1.02      5.61      6.93
+B GPT-2 L8 width       12288 features                       1.03      5.37      6.78
+B GPT-2 L8 width       24576 features                       0.99      4.92      6.57
+B GPT-2 L8 width       49152 features                       0.37      4.58      9.20
+B GPT-2 L8 width       98304 features                       0.35      4.59      8.44
+C GPT-2 MLP neurons    layer 0                              1.00     54.16     64.07
+C GPT-2 MLP neurons    layer 1                              1.01    113.49    117.14
+C GPT-2 MLP neurons    layer 2                              1.01     91.16    102.03
+C GPT-2 MLP neurons    layer 3                              1.01     77.65     91.22
+C GPT-2 MLP neurons    layer 4                              1.00     82.68     96.03
+C GPT-2 MLP neurons    layer 5                              1.00     77.94     90.37
+C GPT-2 MLP neurons    layer 6                              1.00     78.89     91.11
+C GPT-2 MLP neurons    layer 7                              1.00     78.20     91.33
+C GPT-2 MLP neurons    layer 8                              1.00     76.46     89.95
+C GPT-2 MLP neurons    layer 9                              1.00     75.05     88.99
+C GPT-2 MLP neurons    layer 10                             1.00     77.85     91.62
+C GPT-2 MLP neurons    layer 11                             1.00     82.10     94.20
+D Gemma L12 JumpReLU   width 16k, target L0 22              1.03      5.11      9.19
+D Gemma L12 JumpReLU   width 16k, target L0 41              0.99     10.06     16.20
+D Gemma L12 JumpReLU   width 16k, target L0 82              0.98     20.48     32.54
+D Gemma L12 JumpReLU   width 16k, target L0 176             1.00     43.92     65.97
+D Gemma L12 JumpReLU   width 16k, target L0 445             0.99    101.56    133.93
+D Gemma L12 JumpReLU   width 65k, target L0 21              1.03      4.80      8.59
+D Gemma L12 JumpReLU   width 65k, target L0 38              1.01      8.92     15.26
+D Gemma L12 JumpReLU   width 65k, target L0 72              0.99     18.34     30.20
+D Gemma L12 JumpReLU   width 65k, target L0 141             0.99     34.54     53.94
+D Gemma L12 JumpReLU   width 65k, target L0 297             1.00     69.87    100.03
+D Gemma depth          layer 6, 16k canonical               0.94     16.51     26.86
+D Gemma depth          layer 18, 16k canonical              0.98     16.59     26.60
+D Gemma MLP gates      layer 6                              1.00    250.26    285.11
+D Gemma MLP gates      layer 12                             1.00    298.26    325.64
+D Gemma MLP gates      layer 18                             1.00    212.30    247.67
+
+gap ratio: ~1.0 smooth crossing (up to ~1.2-1.3 on very thin tails); below ~0.8 = values avoid the threshold
+A GPT-2 res-jb         median gap  0.97  (range 0.10-2.89)
+B GPT-2 L8 width       median gap  1.00  (range 0.35-1.03)
+C GPT-2 MLP neurons    median gap  1.00  (range 1.00-1.01)
+D Gemma L12 JumpReLU   median gap  0.99  (range 0.98-1.03)
+D Gemma depth          median gap  0.96  (range 0.94-0.98)
+D Gemma MLP gates      median gap  1.00  (range 1.00-1.00)
+[plot] results/gap/plot01_cell8.png
+[ 16.5 min] densities saved to /home/casten/projects/bloom-filter-test/results/gap/densities.npz
+[ 16.5 min] done
+
+## Reading the results
+== done in 16 min. See results/gap/summary.txt and results/gap/*.png

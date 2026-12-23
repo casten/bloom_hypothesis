@@ -1,0 +1,371 @@
+== Sun Dec 20 07:56:22 PM PST 2026  mode=rocm  model=gemma  cores=32
+== GPU checks
+   crw-rw----+ 1 root render 226, 128 Dec 20 19:53 /dev/dri/renderD128
+   crw-rw----+ 1 root render 509,   0 Dec 20 19:53 /dev/kfd
+torch 2.15.0+rocm10.2.0 | GPU: AMD Radeon 8060S Graphics
+== AMD PyTorch already installed and GPU works
+== torch 2.15.0+rocm10.2.0
+== ready: transformer_lens  | torch 2.15.0+rocm10.2.0
+== Hugging Face access to Gemma 2 2B: OK
+== running gemma on rocm (GPT-2 on GPU: ~1 min; Gemma 2 2B on GPU: roughly 5-15 min)
+Input Notebook:  bloom_v5.ipynb
+Output Notebook: results/gemma/bloom_results.ipynb
+Executing:   0%|          | 0/23 [00:00<?, ?cell/s][IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Executing notebook with kernel: python3
+Executing Cell 1---------------------------------------
+Ending Cell 1------------------------------------------
+Executing:   4%|▍         | 1/23 [00:00<00:08,  2.47cell/s]Executing Cell 2---------------------------------------
+/home/casten/projects/bloom-filter-test/.venv/lib/python3.14/site-packages/tqdm/auto.py:21: TqdmWarning: IProgress not found. Please update jupyter and ipywidgets. See https://ipywidgets.readthedocs.io/en/stable/user_install.html
+  from .autonotebook import tqdm as notebook_tqdm
+
+device: cuda | torch 2.15.0+rocm10.2.0 | threads 32
+
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 288/288 [00:00<00:00, 24728.95it/s]
+
+
+Loaded pretrained model gemma-2-2b into HookedTransformer
+model gemma-2-2b | width 2304 | hook blocks.12.hook_resid_post | SAE features 16384 | JumpReLUSAE
+
+Ending Cell 2------------------------------------------
+Executing:   9%|▊         | 2/23 [00:10<02:09,  6.18s/cell]Executing Cell 3---------------------------------------
+Ending Cell 3------------------------------------------
+Executing Cell 4---------------------------------------
+30 concepts, 72 sentences each, 168 template filler sentences
+
+Ending Cell 4------------------------------------------
+Executing Cell 5---------------------------------------
+Ending Cell 5------------------------------------------
+Executing Cell 6---------------------------------------
+batch size 8 | stopping after layer 12
+
+Ending Cell 6------------------------------------------
+Executing Cell 7---------------------------------------
+Ending Cell 7------------------------------------------
+Executing Cell 8---------------------------------------
+[features] encoding concept sentences...
+
+volcano    feat   7765  held-out hit=1.00  present mean= 20.03  absent mean=0.763
+chess      feat  10898  held-out hit=1.00  present mean= 11.38  absent mean=0.000
+cheese     feat  12599  held-out hit=1.00  present mean= 19.27  absent mean=0.651
+violin     feat  10739  held-out hit=1.00  present mean= 29.40  absent mean=2.298
+rain       feat   5645  held-out hit=1.00  present mean= 37.06  absent mean=0.040
+dentist    feat   1172  held-out hit=1.00  present mean= 30.51  absent mean=0.129
+rocket     feat   7485  held-out hit=1.00  present mean= 23.68  absent mean=0.210
+bakery     feat  16008  held-out hit=1.00  present mean= 20.56  absent mean=0.471
+soccer     feat   2576  held-out hit=0.47  present mean= 15.23  absent mean=1.929
+spider     feat   6877  held-out hit=1.00  present mean= 24.77  absent mean=0.990
+piano      feat   8671  held-out hit=1.00  present mean= 15.91  absent mean=0.812
+submarine  feat   5152  held-out hit=1.00  present mean= 18.34  absent mean=1.424
+wedding    feat   4230  held-out hit=1.00  present mean= 27.83  absent mean=0.011
+tax        feat   4665  held-out hit=1.00  present mean= 49.39  absent mean=0.000
+dinosaur   feat  13544  held-out hit=1.00  present mean= 17.33  absent mean=0.310
+coffee     feat   1854  held-out hit=1.00  present mean= 40.35  absent mean=0.115
+surgery    feat  14318  held-out hit=1.00  present mean= 28.21  absent mean=0.239
+glacier    feat   2541  held-out hit=1.00  present mean= 26.41  absent mean=0.046
+knitting   feat  16092  held-out hit=1.00  present mean= 15.29  absent mean=0.042
+election   feat  10626  held-out hit=0.83  present mean= 16.17  absent mean=0.014
+bee        feat   5021  held-out hit=1.00  present mean= 15.39  absent mean=0.262
+train      feat  11751  held-out hit=1.00  present mean= 38.18  absent mean=0.207
+guitar     feat   5864  held-out hit=1.00  present mean=  9.92  absent mean=0.127
+desert     feat   2146  held-out hit=1.00  present mean= 16.46  absent mean=0.155
+library    feat  15483  held-out hit=0.72  present mean= 32.57  absent mean=0.060
+whale      feat   9766  held-out hit=1.00  present mean= 18.34  absent mean=1.488
+laptop     feat    253  held-out hit=1.00  present mean= 15.78  absent mean=0.000
+tennis     feat  11259  held-out hit=1.00  present mean= 25.02  absent mean=0.326
+pirate     feat   5209  held-out hit=1.00  present mean= 13.40  absent mean=0.000
+mushroom   feat  13604  held-out hit=1.00  present mean= 14.85  absent mean=0.561
+
+Keeping 28 concepts. Browse features at https://www.neuronpedia.org/gemma-2-2b/12-gemmascope-res-16k/<feature>
+
+Ending Cell 8------------------------------------------
+Executing:  35%|███▍      | 8/23 [01:11<02:23,  9.55s/cell]Executing Cell 9---------------------------------------
+Ending Cell 9------------------------------------------
+Executing Cell 10--------------------------------------
+[main run] load  0 done (1/13)  elapsed  1.2 min  ETA 14.2 min
+
+[main run] load  1 done (2/13)  elapsed  2.9 min  ETA 15.9 min
+
+[main run] load  2 done (3/13)  elapsed  4.4 min  ETA 14.5 min
+
+[main run] load  3 done (4/13)  elapsed  5.9 min  ETA 13.2 min
+
+[main run] load  4 done (5/13)  elapsed  7.8 min  ETA 12.5 min
+
+[main run] load  6 done (6/13)  elapsed  9.7 min  ETA 11.3 min
+
+[main run] load  8 done (7/13)  elapsed 11.0 min  ETA  9.4 min
+
+[main run] load 10 done (8/13)  elapsed 13.1 min  ETA  8.2 min
+
+[main run] load 13 done (9/13)  elapsed 14.6 min  ETA  6.5 min
+
+[main run] load 16 done (10/13)  elapsed 16.5 min  ETA  4.9 min
+
+[main run] load 20 done (11/13)  elapsed 18.8 min  ETA  3.4 min
+
+[main run] load 24 done (12/13)  elapsed 20.5 min  ETA  1.7 min
+
+[main run] load 27 done (13/13)  elapsed 22.4 min  ETA  0.0 min
+
+Ending Cell 10-----------------------------------------
+Executing:  43%|████▎     | 10/23 [23:35<42:52, 197.90s/cell]Executing Cell 11--------------------------------------
+Ending Cell 11-----------------------------------------
+Executing Cell 12--------------------------------------
+threshold   30%: 0.0021  0.0211  0.0433  0.0583  0.0819  0.1198  0.1443  0.1817  0.2200  0.2608  0.3063  0.3250  0.4000
+threshold   10%: 0.0861  0.1205  0.1564  0.1828  0.2315  0.2842  0.3197  0.3804  0.4227  0.4803  0.5279  0.5383  0.5933
+threshold    5%: 0.0862  0.1223  0.1601  0.1877  0.2368  0.2915  0.3298  0.3896  0.4351  0.4967  0.5429  0.5600  0.6000
+threshold    1%: 0.0862  0.1223  0.1601  0.1877  0.2368  0.2915  0.3298  0.3896  0.4351  0.4967  0.5429  0.5600  0.6000
+threshold    0%: 0.0862  0.1223  0.1601  0.1877  0.2368  0.2915  0.3298  0.3896  0.4351  0.4967  0.5429  0.5600  0.6000
+
+<Figure size 700x450 with 1 Axes>
+Ending Cell 12-----------------------------------------
+Executing:  52%|█████▏    | 12/23 [23:35<25:48, 140.77s/cell]Executing Cell 13--------------------------------------
+Ending Cell 13-----------------------------------------
+Executing Cell 14--------------------------------------
+share of all false alarms (> 0), by feature:
+  bakery      11.2%   rate at top load 1.000
+  wedding     10.3%   rate at top load 0.250
+  volcano      9.0%   rate at top load 0.917
+  submarine    8.2%   rate at top load 1.000
+  whale        6.4%   rate at top load 1.000
+  violin       6.0%   rate at top load 1.000
+  cheese       5.6%   rate at top load 1.000
+  mushroom     4.4%   rate at top load 1.000
+  piano        4.0%   rate at top load 1.000
+  spider       3.8%   rate at top load 1.000
+  tennis       3.6%   rate at top load 1.000
+  dinosaur     3.5%   rate at top load 0.778
+  surgery      3.2%   rate at top load 0.667
+  bee          3.1%   rate at top load 0.583
+  rocket       2.9%   rate at top load 0.625
+  train        2.8%   rate at top load 0.500
+  coffee       2.7%   rate at top load 0.600
+  desert       2.4%   rate at top load 0.727
+  knitting     1.9%   rate at top load 0.571
+  guitar       1.5%   rate at top load 0.368
+  dentist      1.2%   rate at top load 0.400
+  glacier      1.1%   rate at top load 0.200
+  rain         0.8%   rate at top load 0.111
+  election     0.4%   rate at top load 0.143
+  chess        0.1%   rate at top load 0.000
+  tax          0.0%   rate at top load 0.000
+  laptop       0.0%   rate at top load 0.000
+  pirate       0.0%   rate at top load 0.000
+
+<Figure size 700x450 with 1 Axes>
+pooled rate without the top 3: [0.0223 0.061  0.0978 0.1261 0.1729 0.2333 0.2724 0.3351 0.3869 0.4553
+ 0.5052 0.5231 0.5768]
+concentration (Gini, 0 = even, 1 = one feature): 0.47
+
+Ending Cell 14-----------------------------------------
+Executing Cell 15--------------------------------------
+Ending Cell 15-----------------------------------------
+Executing:  65%|██████▌   | 15/23 [23:36<11:35, 86.96s/cell] Executing Cell 16--------------------------------------
+<Figure size 700x450 with 1 Axes>
+mean pre-activation at load 0: -0.101   at load 27: +0.160   slope per concept: +0.0110
+The top tail reaches the cut-off: some ghosts get through at high load.
+
+<Figure size 700x450 with 1 Axes>
+26/28 features rise above their own baseline at top load; median rise +0.168
+baseline margin below cut-off (load 0): wedding=+0.04 bakery=+0.02 volcano=-0.01 submarine=-0.03 surgery=-0.04 coffee=-0.04 ...
+
+Ending Cell 16-----------------------------------------
+Executing Cell 17--------------------------------------
+Ending Cell 17-----------------------------------------
+Executing:  74%|███████▍  | 17/23 [23:36<06:23, 63.84s/cell]Executing Cell 18--------------------------------------
+bloom     AIC=  72290.1  params=[0.0302 0.8484 0.0824]
+linear    AIC=  72604.8  params=[0.0237 0.1134]
+
+logistic  AIC=  72326.5  params=[ 3.71000000e-02 -3.20674800e+02 -1.33648656e+05]
+
+<Figure size 640x480 with 1 Axes>
+Note: a plateau well below 1 means only some features can fire, which a single Bloom curve doesn't predict. Check 5b.
+
+Ending Cell 18-----------------------------------------
+Executing Cell 19--------------------------------------
+Ending Cell 19-----------------------------------------
+Executing:  83%|████████▎ | 19/23 [23:43<03:08, 47.14s/cell]Executing Cell 20--------------------------------------
+encoder sim range (centred): [-0.048  0.008  0.077]
+decoder sim range (centred): [-0.049  0.016  0.126]
+
+corr(decoder sim, leakage) real:    +0.0564
+corr(similarity, leakage) real:     +0.0791
+corr(similarity, leakage) shuffled: +0.0022
+
+<Figure size 640x480 with 1 Axes>
+
+present    -> leaks into   extra   enc sim
+violin     -> piano       +0.448   +0.097
+bee        -> spider      +0.443   +0.077
+guitar     -> violin      +0.386   +0.031
+whale      -> submarine   +0.304   +0.026
+spider     -> whale       +0.251   +0.056
+piano      -> violin      +0.211   +0.097
+pirate     -> submarine   +0.147   +0.018
+chess      -> tennis      +0.137   +0.110
+bee        -> whale       +0.128   +0.008
+surgery    -> cheese      +0.124   +0.051
+dentist    -> surgery     +0.089   +0.053
+spider     -> mushroom    +0.088   -0.002
+
+Ending Cell 20-----------------------------------------
+Executing:  87%|████████▋ | 20/23 [23:43<01:58, 39.44s/cell]Executing Cell 21--------------------------------------
+Ending Cell 21-----------------------------------------
+Executing Cell 22--------------------------------------
+target wax     -> feature 2051  (on mean 15.03)
+target candle  -> feature 8750  (on mean 13.95)
+target crayon  -> feature 11430  (on mean 12.69)
+target soap    -> feature 2397  (on mean 12.75)
+target cloud   -> feature 1596  (on mean 45.10)
+[property test] condition neither (1/4)
+
+[property test] condition oily (2/4)
+
+[property test] condition hard (3/4)
+
+[property test] condition both (4/4)
+
+
+pre-activation (fraction of normal 'on' strength)
+target     neither      oily      hard      both   interaction [95% CI]
+wax         -0.376    -0.368    -0.378    -0.388   -0.018 [-0.049, +0.015]
+candle      -0.192    +0.031    -0.081    +0.043   -0.099 [-0.128, -0.071]  <- sub-additive
+crayon      -0.231    -0.185    -0.221    -0.165   +0.009 [-0.023, +0.041]
+soap        -0.248    -0.237    -0.253    -0.241   -0.000 [-0.017, +0.017]
+cloud       -0.115    -0.119    -0.090    -0.098   -0.004 [-0.012, +0.003]
+
+post-activation (fraction of normal 'on' strength)
+target     neither      oily      hard      both   interaction [95% CI]
+
+wax         +0.000    +0.000    +0.000    +0.000   +0.000 [+0.000, +0.000]
+candle      +0.000    +0.185    +0.057    +0.210   -0.032 [-0.072, +0.009]
+crayon      +0.000    +0.001    +0.000    +0.001   +0.000 [-0.004, +0.004]
+soap        +0.000    +0.000    +0.000    +0.000   +0.000 [+0.000, +0.000]
+cloud       +0.000    +0.000    +0.000    +0.000   +0.000 [+0.000, +0.000]
+
+<Figure size 800x400 with 1 Axes>
+Ending Cell 22-----------------------------------------
+Executing:  96%|█████████▌| 22/23 [25:11<00:40, 40.84s/cell]Executing Cell 23--------------------------------------
+Ending Cell 23-----------------------------------------
+Executing: 100%|██████████| 23/23 [25:14<00:00, 65.84s/cell]
+[main run] load  4 done (5/13)  elapsed  7.8 min  ETA 12.5 min
+[main run] load  6 done (6/13)  elapsed  9.7 min  ETA 11.3 min
+[main run] load  8 done (7/13)  elapsed 11.0 min  ETA  9.4 min
+[main run] load 10 done (8/13)  elapsed 13.1 min  ETA  8.2 min
+[main run] load 13 done (9/13)  elapsed 14.6 min  ETA  6.5 min
+[main run] load 16 done (10/13)  elapsed 16.5 min  ETA  4.9 min
+[main run] load 20 done (11/13)  elapsed 18.8 min  ETA  3.4 min
+[main run] load 24 done (12/13)  elapsed 20.5 min  ETA  1.7 min
+[main run] load 27 done (13/13)  elapsed 22.4 min  ETA  0.0 min
+
+## 5. Threshold sweep
+threshold   30%: 0.0021  0.0211  0.0433  0.0583  0.0819  0.1198  0.1443  0.1817  0.2200  0.2608  0.3063  0.3250  0.4000
+threshold   10%: 0.0861  0.1205  0.1564  0.1828  0.2315  0.2842  0.3197  0.3804  0.4227  0.4803  0.5279  0.5383  0.5933
+threshold    5%: 0.0862  0.1223  0.1601  0.1877  0.2368  0.2915  0.3298  0.3896  0.4351  0.4967  0.5429  0.5600  0.6000
+threshold    1%: 0.0862  0.1223  0.1601  0.1877  0.2368  0.2915  0.3298  0.3896  0.4351  0.4967  0.5429  0.5600  0.6000
+threshold    0%: 0.0862  0.1223  0.1601  0.1877  0.2368  0.2915  0.3298  0.3896  0.4351  0.4967  0.5429  0.5600  0.6000
+[plot] results/gemma/plot01_cell11.png
+
+## 5b. Per-feature breakdown
+share of all false alarms (> 0), by feature:
+  bakery      11.2%   rate at top load 1.000
+  wedding     10.3%   rate at top load 0.250
+  volcano      9.0%   rate at top load 0.917
+  submarine    8.2%   rate at top load 1.000
+  whale        6.4%   rate at top load 1.000
+  violin       6.0%   rate at top load 1.000
+  cheese       5.6%   rate at top load 1.000
+  mushroom     4.4%   rate at top load 1.000
+  piano        4.0%   rate at top load 1.000
+  spider       3.8%   rate at top load 1.000
+  tennis       3.6%   rate at top load 1.000
+  dinosaur     3.5%   rate at top load 0.778
+  surgery      3.2%   rate at top load 0.667
+  bee          3.1%   rate at top load 0.583
+  rocket       2.9%   rate at top load 0.625
+  train        2.8%   rate at top load 0.500
+  coffee       2.7%   rate at top load 0.600
+  desert       2.4%   rate at top load 0.727
+  knitting     1.9%   rate at top load 0.571
+  guitar       1.5%   rate at top load 0.368
+  dentist      1.2%   rate at top load 0.400
+  glacier      1.1%   rate at top load 0.200
+  rain         0.8%   rate at top load 0.111
+  election     0.4%   rate at top load 0.143
+  chess        0.1%   rate at top load 0.000
+  tax          0.0%   rate at top load 0.000
+  laptop       0.0%   rate at top load 0.000
+  pirate       0.0%   rate at top load 0.000
+[plot] results/gemma/plot02_cell13.png
+pooled rate without the top 3: [0.0223 0.061  0.0978 0.1261 0.1729 0.2333 0.2724 0.3351 0.3869 0.4553
+ 0.5052 0.5231 0.5768]
+concentration (Gini, 0 = even, 1 = one feature): 0.47
+
+## 6. Hidden leakage: the pre-activation
+[plot] results/gemma/plot03_cell15.png
+mean pre-activation at load 0: -0.101   at load 27: +0.160   slope per concept: +0.0110
+The top tail reaches the cut-off: some ghosts get through at high load.
+[plot] results/gemma/plot04_cell15.png
+26/28 features rise above their own baseline at top load; median rise +0.168
+baseline margin below cut-off (load 0): wedding=+0.04 bakery=+0.02 volcano=-0.01 submarine=-0.03 surgery=-0.04 coffee=-0.04 ...
+
+## 7. Curve fits
+bloom     AIC=  72290.1  params=[0.0302 0.8484 0.0824]
+linear    AIC=  72604.8  params=[0.0237 0.1134]
+logistic  AIC=  72326.5  params=[ 3.71000000e-02 -3.20674800e+02 -1.33648656e+05]
+[plot] results/gemma/plot05_cell17.png
+Note: a plateau well below 1 means only some features can fire, which a single Bloom curve doesn't predict. Check 5b.
+
+## 8. Is leakage structured or random?
+encoder sim range (centred): [-0.048  0.008  0.077]
+decoder sim range (centred): [-0.049  0.016  0.126]
+corr(decoder sim, leakage) real:    +0.0564
+corr(similarity, leakage) real:     +0.0791
+corr(similarity, leakage) shuffled: +0.0022
+[plot] results/gemma/plot06_cell19.png
+
+present    -> leaks into   extra   enc sim
+violin     -> piano       +0.448   +0.097
+bee        -> spider      +0.443   +0.077
+guitar     -> violin      +0.386   +0.031
+whale      -> submarine   +0.304   +0.026
+spider     -> whale       +0.251   +0.056
+piano      -> violin      +0.211   +0.097
+pirate     -> submarine   +0.147   +0.018
+chess      -> tennis      +0.137   +0.110
+bee        -> whale       +0.128   +0.008
+surgery    -> cheese      +0.124   +0.051
+dentist    -> surgery     +0.089   +0.053
+spider     -> mushroom    +0.088   -0.002
+
+## 9. Property mixing: oily + hard → wax?
+target wax     -> feature 2051  (on mean 15.03)
+target candle  -> feature 8750  (on mean 13.95)
+target crayon  -> feature 11430  (on mean 12.69)
+target soap    -> feature 2397  (on mean 12.75)
+target cloud   -> feature 1596  (on mean 45.10)
+[property test] condition neither (1/4)
+[property test] condition oily (2/4)
+[property test] condition hard (3/4)
+[property test] condition both (4/4)
+
+pre-activation (fraction of normal 'on' strength)
+target     neither      oily      hard      both   interaction [95% CI]
+wax         -0.376    -0.368    -0.378    -0.388   -0.018 [-0.049, +0.015]
+candle      -0.192    +0.031    -0.081    +0.043   -0.099 [-0.128, -0.071]  <- sub-additive
+crayon      -0.231    -0.185    -0.221    -0.165   +0.009 [-0.023, +0.041]
+soap        -0.248    -0.237    -0.253    -0.241   -0.000 [-0.017, +0.017]
+cloud       -0.115    -0.119    -0.090    -0.098   -0.004 [-0.012, +0.003]
+
+post-activation (fraction of normal 'on' strength)
+target     neither      oily      hard      both   interaction [95% CI]
+wax         +0.000    +0.000    +0.000    +0.000   +0.000 [+0.000, +0.000]
+candle      +0.000    +0.185    +0.057    +0.210   -0.032 [-0.072, +0.009]
+crayon      +0.000    +0.001    +0.000    +0.001   +0.000 [-0.004, +0.004]
+soap        +0.000    +0.000    +0.000    +0.000   +0.000 [+0.000, +0.000]
+cloud       +0.000    +0.000    +0.000    +0.000   +0.000 [+0.000, +0.000]
+[plot] results/gemma/plot07_cell21.png
+
+## Reading the results
+== done in 25 min. See results/gemma/summary.txt and results/gemma/*.png

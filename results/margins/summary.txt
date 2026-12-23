@@ -1,0 +1,75 @@
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 148/148 [00:00<00:00, 6364.13it/s]
+
+Loaded pretrained model gpt2-small into HookedTransformer
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 148/148 [00:00<00:00, 28511.71it/s]
+
+Loaded pretrained model gpt2-small into HookedTransformer
+[  0.1 min] device cuda | 12 blocks | 13 SAEs
+
+## Data: real text
+[  0.1 min] pile-10k: 40 calibration + 160 evaluation documents x 128 tokens
+[  0.1 min] helpers ready
+
+## A. Margin map
+[  0.2 min] SAE  0 blocks.0.hook_resid_pre  used 18504  L0/token   15.8  off-but-within 5%: 0.0289  10%: 0.0493  20%: 0.0909
+[  0.2 min] SAE  1 blocks.1.hook_resid_pre  used 17218  L0/token   17.6  off-but-within 5%: 0.0061  10%: 0.0304  20%: 0.0765
+[  0.2 min] SAE  2 blocks.2.hook_resid_pre  used 17067  L0/token   21.3  off-but-within 5%: 0.0023  10%: 0.0166  20%: 0.0521
+[  0.3 min] SAE  3 blocks.3.hook_resid_pre  used 19157  L0/token   29.1  off-but-within 5%: 0.0004  10%: 0.0040  20%: 0.0213
+[  0.3 min] SAE  4 blocks.4.hook_resid_pre  used 22408  L0/token   37.7  off-but-within 5%: 0.0001  10%: 0.0008  20%: 0.0065
+[  0.4 min] SAE  5 blocks.5.hook_resid_pre  used 23779  L0/token   49.5  off-but-within 5%: 0.0001  10%: 0.0004  20%: 0.0024
+[  0.4 min] SAE  6 blocks.6.hook_resid_pre  used 24177  L0/token   56.8  off-but-within 5%: 0.0001  10%: 0.0003  20%: 0.0012
+[  0.5 min] SAE  7 blocks.7.hook_resid_pre  used 24356  L0/token   64.3  off-but-within 5%: 0.0002  10%: 0.0004  20%: 0.0010
+[  0.5 min] SAE  8 blocks.8.hook_resid_pre  used 24445  L0/token   71.7  off-but-within 5%: 0.0002  10%: 0.0004  20%: 0.0010
+[  0.6 min] SAE  9 blocks.9.hook_resid_pre  used 24490  L0/token   76.2  off-but-within 5%: 0.0002  10%: 0.0004  20%: 0.0009
+[  0.6 min] SAE 10 blocks.10.hook_resid_pre used 24386  L0/token   57.7  off-but-within 5%: 0.0001  10%: 0.0003  20%: 0.0007
+[  0.7 min] SAE 11 blocks.11.hook_resid_pre used 24400  L0/token   61.9  off-but-within 5%: 0.0002  10%: 0.0003  20%: 0.0008
+[  0.8 min] SAE 12 blocks.11.hook_resid_post used 24339  L0/token   75.1  off-but-within 5%: 0.0002  10%: 0.0004  20%: 0.0009
+[plot] results/margins/plot01_cell6.png
+
+## B. Quantisation sweep
+[  0.8 min] clean loss 3.5561  (perplexity 35.03)
+[  0.9 min] 8 bits: loss 3.5577 (+0.0015)  ghosts 1.05e-04  predicted 1.10e-04  misses 0.051  noise rms 0.198
+[  1.0 min] 6 bits: loss 3.6087 (+0.0526)  ghosts 4.56e-04  predicted 6.63e-04  misses 0.234  noise rms 0.927
+[  1.1 min] 5 bits: loss 3.7780 (+0.2218)  ghosts 3.14e-04  predicted 1.56e-03  misses 0.561  noise rms 1.636
+[  1.1 min] 4 bits: loss 6.9382 (+3.3820)  ghosts 3.39e-02  predicted 1.43e-02  misses 0.738  noise rms 6.838
+[  1.2 min] 3 bits: loss 7.9019 (+4.3458)  ghosts 4.61e-01  predicted 4.63e-02  misses 0.402  noise rms 14.553
+[plot] results/margins/plot02_cell8.png
+
+## C. Which blocks are fragile?
+[  1.3 min] block  0 at 3 bits: loss +1.1707  ghosts 2.87e-02  predicted 4.10e-02  noise 1.661
+[  1.4 min] block  1 at 3 bits: loss +0.1969  ghosts 2.54e-03  predicted 1.49e-02  noise 1.525
+[  1.5 min] block  2 at 3 bits: loss +1.2497  ghosts 1.58e-01  predicted 1.05e-02  noise 3.534
+[  1.5 min] block  3 at 3 bits: loss +0.1897  ghosts 1.19e-03  predicted 4.51e-03  noise 2.177
+[  1.6 min] block  4 at 3 bits: loss +0.2833  ghosts 1.30e-03  predicted 3.35e-03  noise 2.182
+[  1.7 min] block  5 at 3 bits: loss +0.2274  ghosts 1.08e-03  predicted 3.53e-03  noise 2.753
+[  1.8 min] block  6 at 3 bits: loss +0.2361  ghosts 1.54e-03  predicted 3.57e-03  noise 2.681
+[  1.9 min] block  7 at 3 bits: loss +0.1874  ghosts 1.30e-03  predicted 3.34e-03  noise 2.690
+[  2.0 min] block  8 at 3 bits: loss +0.2252  ghosts 1.59e-03  predicted 3.59e-03  noise 2.692
+[  2.1 min] block  9 at 3 bits: loss +0.1241  ghosts 1.10e-03  predicted 1.99e-03  noise 3.108
+[  2.2 min] block 10 at 3 bits: loss +0.1398  ghosts 1.90e-03  predicted 3.39e-03  noise 4.882
+[  2.3 min] block 11 at 3 bits: loss +0.1908  ghosts 2.28e-02  predicted 6.37e-03  noise 7.926
+  margin-based prediction    vs loss increase: Spearman +0.53  (p=0.075)
+  noise size alone           vs loss increase: Spearman -0.28  (p=0.379)
+  margin thinness alone      vs loss increase: Spearman +0.50  (p=0.101)
+  actual ghost rate          vs loss increase: Spearman +0.45  (p=0.138)
+[plot] results/margins/plot03_cell10.png
+
+## D. Margin-guided mixed precision
+[  2.4 min] uniform 4-bit      loss 6.9382  (+3.3820)  bits [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+[  2.4 min] margin-guided      loss 6.4978  (+2.9416)  bits [6, 6, 6, 4, 3, 3, 3, 3, 4, 3, 3, 4]
+[  2.4 min] reversed           loss 7.5836  (+4.0274)  bits [3, 3, 3, 3, 6, 4, 4, 6, 3, 6, 4, 3]
+[  2.6 min] random (mean of 5)  loss 7.3145  range 6.5539-7.8133
+[  2.6 min] oracle             loss 6.1063  (+2.5502)  bits [6, 3, 6, 3, 6, 4, 4, 3, 4, 3, 3, 3]
+[plot] results/margins/plot04_cell12.png
+
+clean perplexity 35.03
+uniform 4-bit        perplexity 1030.89
+margin-guided        perplexity 663.67
+reversed             perplexity 1965.63
+random (mean of 5)   perplexity 1501.99
+oracle               perplexity 448.70
+[  2.6 min] done
+
+## Reading the results

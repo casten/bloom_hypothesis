@@ -1,0 +1,156 @@
+Input Notebook:  feature_gptq.ipynb
+Output Notebook: results/gptq/bloom_results.ipynb
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Executing notebook with kernel: python3
+Executing Cell 1---------------------------------------
+Ending Cell 1------------------------------------------
+Executing Cell 2---------------------------------------
+/home/casten/projects/bloom-filter-test/.venv/lib/python3.14/site-packages/tqdm/auto.py:21: TqdmWarning: IProgress not found. Please update jupyter and ipywidgets. See https://ipywidgets.readthedocs.io/en/stable/user_install.html
+  from .autonotebook import tqdm as notebook_tqdm
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 148/148 [00:00<00:00, 29057.58it/s]
+
+
+Loaded pretrained model gpt2-small into HookedTransformer
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 148/148 [00:00<00:00, 24511.63it/s]
+
+
+Loaded pretrained model gpt2-small into HookedTransformer
+[  0.1 min] batch 4 | pause after each GPU batch 10 ms
+
+[  0.1 min] device cuda | GPTQ maths on cpu | threads 24 | bits [4, 3] | group 128 | band 0.1
+
+Ending Cell 2------------------------------------------
+Executing Cell 3---------------------------------------
+[  0.1 min] pile-10k: 96 calibration + 160 evaluation documents x 128 tokens
+
+Ending Cell 3------------------------------------------
+Executing Cell 4---------------------------------------
+[  0.1 min] helpers ready
+
+Ending Cell 4------------------------------------------
+Executing Cell 5---------------------------------------
+Ending Cell 5------------------------------------------
+Executing Cell 6---------------------------------------
+[  0.2 min] SAE  0: active within 10% of switching off 0.120 (37695 pairs)   inactive within 10% of switching on 0.04872 (16830332 pairs)
+
+[  0.2 min] SAE  1: active within 10% of switching off 0.103 (35404 pairs)   inactive within 10% of switching on 0.03403 (9995750 pairs)
+
+[  0.2 min] SAE  2: active within 10% of switching off 0.103 (43587 pairs)   inactive within 10% of switching on 0.02036 (6051866 pairs)
+
+[  0.3 min] SAE  3: active within 10% of switching off 0.106 (62262 pairs)   inactive within 10% of switching on 0.00516 (1773623 pairs)
+
+[  0.3 min] SAE  4: active within 10% of switching off 0.107 (81344 pairs)   inactive within 10% of switching on 0.00110 (459831 pairs)
+
+[  0.4 min] SAE  5: active within 10% of switching off 0.104 (105334 pairs)   inactive within 10% of switching on 0.00045 (204304 pairs)
+
+[  0.4 min] SAE  6: active within 10% of switching off 0.105 (122157 pairs)   inactive within 10% of switching on 0.00038 (179818 pairs)
+
+[  0.5 min] SAE  7: active within 10% of switching off 0.104 (137338 pairs)   inactive within 10% of switching on 0.00037 (179955 pairs)
+
+[  0.6 min] SAE  8: active within 10% of switching off 0.105 (155384 pairs)   inactive within 10% of switching on 0.00040 (194691 pairs)
+
+[  0.6 min] SAE  9: active within 10% of switching off 0.105 (165177 pairs)   inactive within 10% of switching on 0.00041 (202217 pairs)
+
+[  0.7 min] SAE 10: active within 10% of switching off 0.106 (125135 pairs)   inactive within 10% of switching on 0.00032 (156280 pairs)
+
+[  0.7 min] SAE 11: active within 10% of switching off 0.107 (136496 pairs)   inactive within 10% of switching on 0.00034 (167555 pairs)
+
+[  0.8 min] SAE 12: active within 10% of switching off 0.105 (164010 pairs)   inactive within 10% of switching on 0.00041 (197788 pairs)
+
+<Figure size 700x400 with 1 Axes>
+Ending Cell 6------------------------------------------
+Executing Cell 7---------------------------------------
+Ending Cell 7------------------------------------------
+Executing Cell 8---------------------------------------
+[  1.2 min] margins     weights: max 10.02  share of weight on top 10% tokens 0.27
+
+[  1.2 min] on-margins  weights: max 10.02  share of weight on top 10% tokens 0.22
+
+[  1.2 min] shuffled    weights: max 10.02  share of weight on top 10% tokens 0.27
+
+[  1.2 min] gradient    weights: max 18.03  share of weight on top 10% tokens 0.48
+
+[  1.2 min] correlation of margin weights with gradient weights, by block: [-0.13 -0.05 -0.03 -0.02  0.01  0.03  0.02 -0.02 -0.02 -0.04 -0.02  0.14]
+
+Ending Cell 8------------------------------------------
+Executing Cell 9---------------------------------------
+Ending Cell 9------------------------------------------
+Executing Cell 10--------------------------------------
+[  1.2 min] GPTQ ready
+
+Ending Cell 10-----------------------------------------
+Executing Cell 11--------------------------------------
+Ending Cell 11-----------------------------------------
+Executing Cell 12--------------------------------------
+[  1.3 min] clean perplexity 35.02
+
+[  1.5 min] 4 bits  rtn              perplexity      56.73   lost 0.530   ghosts 1.18e-03   (  12 s)
+
+[  3.6 min] 4 bits  gptq             perplexity      41.43   lost 0.294   ghosts 6.44e-04   ( 125 s)
+
+[  5.6 min] 4 bits  gptq+margins     perplexity      42.43   lost 0.321   ghosts 6.36e-04   ( 123 s)
+
+[  7.7 min] 4 bits  gptq+on-margins  perplexity      41.64   lost 0.316   ghosts 6.20e-04   ( 122 s)
+
+[  9.7 min] 4 bits  gptq+shuffled    perplexity      40.55   lost 0.307   ghosts 5.97e-04   ( 122 s)
+
+[ 11.8 min] 4 bits  gptq+gradient    perplexity      41.64   lost 0.311   ghosts 6.48e-04   ( 123 s)
+
+[ 11.9 min] 3 bits  rtn              perplexity     780.53   lost 0.841   ghosts 1.23e-02   (  10 s)
+
+[ 14.0 min] 3 bits  gptq             perplexity      70.51   lost 0.528   ghosts 1.48e-03   ( 124 s)
+
+[ 16.0 min] 3 bits  gptq+margins     perplexity      78.24   lost 0.548   ghosts 1.52e-03   ( 122 s)
+
+[ 18.1 min] 3 bits  gptq+on-margins  perplexity      71.03   lost 0.534   ghosts 1.48e-03   ( 122 s)
+
+[ 20.1 min] 3 bits  gptq+shuffled    perplexity      69.16   lost 0.537   ghosts 1.44e-03   ( 122 s)
+
+[ 22.2 min] 3 bits  gptq+gradient    perplexity      70.40   lost 0.529   ghosts 1.68e-03   ( 123 s)
+
+Ending Cell 12-----------------------------------------
+Executing Cell 13--------------------------------------
+Ending Cell 13-----------------------------------------
+Executing Cell 14--------------------------------------
+clean perplexity 35.02
+
+perplexity          4 bits    3 bits
+rtn                  56.73    780.53
+gptq                 41.43     70.51
+gptq+margins         42.43     78.24
+gptq+on-margins      41.64     71.03
+gptq+shuffled        40.55     69.16
+gptq+gradient        41.64     70.40
+
+lost features       4 bits    3 bits
+rtn                  0.530     0.841
+gptq                 0.294     0.528
+gptq+margins         0.321     0.548
+gptq+on-margins      0.316     0.534
+gptq+shuffled        0.307     0.537
+gptq+gradient        0.311     0.529
+
+ghosts              4 bits    3 bits
+rtn               1.18e-03  1.23e-02
+gptq              6.44e-04  1.48e-03
+gptq+margins      6.36e-04  1.52e-03
+gptq+on-margins   6.20e-04  1.48e-03
+gptq+shuffled     5.97e-04  1.44e-03
+gptq+gradient     6.48e-04  1.68e-03
+
+change vs plain GPTQ (perplexity, negative = better)
+gptq+margins         +2.4%    +11.0%
+gptq+on-margins      +0.5%     +0.7%
+gptq+shuffled        -2.1%     -1.9%
+gptq+gradient        +0.5%     -0.2%
+
+<Figure size 1200x400 with 2 Axes>
+[ 22.2 min] done
+
+Ending Cell 14-----------------------------------------
+Executing Cell 15--------------------------------------
+Ending Cell 15-----------------------------------------

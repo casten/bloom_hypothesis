@@ -1,0 +1,649 @@
+[  0.1 min] batch 4 | pause after each GPU batch 10 ms
+[  0.1 min] device cuda | GPTQ maths on cpu | threads 24 | bits [4, 3] | group 128 | band 0.1
+[  0.1 min] pile-10k: 96 calibration + 160 evaluation documents x 128 tokens
+[  0.1 min] helpers ready
+[  0.2 min] SAE  0: active within 10% of switching off 0.120 (37695 pairs)   inactive within 10% of switching on 0.04872 (16830332 pairs)
+[  0.2 min] SAE  1: active within 10% of switching off 0.103 (35404 pairs)   inactive within 10% of switching on 0.03403 (9995750 pairs)
+[  0.2 min] SAE  2: active within 10% of switching off 0.103 (43587 pairs)   inactive within 10% of switching on 0.02036 (6051866 pairs)
+[  0.3 min] SAE  3: active within 10% of switching off 0.106 (62262 pairs)   inactive within 10% of switching on 0.00516 (1773623 pairs)
+[  0.3 min] SAE  4: active within 10% of switching off 0.107 (81344 pairs)   inactive within 10% of switching on 0.00110 (459831 pairs)
+[  0.4 min] SAE  5: active within 10% of switching off 0.104 (105334 pairs)   inactive within 10% of switching on 0.00045 (204304 pairs)
+[  0.4 min] SAE  6: active within 10% of switching off 0.105 (122157 pairs)   inactive within 10% of switching on 0.00038 (179818 pairs)
+[  0.5 min] SAE  7: active within 10% of switching off 0.104 (137338 pairs)   inactive within 10% of switching on 0.00037 (179955 pairs)
+[  0.6 min] SAE  8: active within 10% of switching off 0.105 (155384 pairs)   inactive within 10% of switching on 0.00040 (194691 pairs)
+[  0.6 min] SAE  9: active within 10% of switching off 0.105 (165177 pairs)   inactive within 10% of switching on 0.00041 (202217 pairs)
+[  0.7 min] SAE 10: active within 10% of switching off 0.106 (125135 pairs)   inactive within 10% of switching on 0.00032 (156280 pairs)
+[  0.7 min] SAE 11: active within 10% of switching off 0.107 (136496 pairs)   inactive within 10% of switching on 0.00034 (167555 pairs)
+[  0.8 min] SAE 12: active within 10% of switching off 0.105 (164010 pairs)   inactive within 10% of switching on 0.00041 (197788 pairs)
+[  1.2 min] margins     weights: max 10.02  share of weight on top 10% tokens 0.27
+[  1.2 min] on-margins  weights: max 10.02  share of weight on top 10% tokens 0.22
+[  1.2 min] shuffled    weights: max 10.02  share of weight on top 10% tokens 0.27
+[  1.2 min] gradient    weights: max 18.03  share of weight on top 10% tokens 0.48
+[  1.2 min] correlation of margin weights with gradient weights, by block: [-0.13 -0.05 -0.03 -0.02  0.01  0.03  0.02 -0.02 -0.02 -0.04 -0.02  0.14]
+[  1.2 min] GPTQ ready
+[  1.3 min] clean perplexity 35.02
+[  1.3 min] start 4 bits rtn | RAM used 16.1/119 GB, torch GPU 2.8 GB
+[  1.5 min] 4 bits  rtn              perplexity      56.73   lost 0.530   ghosts 1.18e-03   (  12 s)
+[  1.5 min] start 4 bits gptq | RAM used 16.1/119 GB, torch GPU 2.8 GB
+[  1.5 min]   gptq 4b block 0: collect QKV inputs | RAM used 16.1/119 GB, torch GPU 2.8 GB
+[  1.5 min]   gptq 4b block 0: GPTQ QKV (768, 768) | RAM used 16.1/119 GB, torch GPU 2.8 GB
+[  1.5 min]   gptq 4b block 0: W_O | RAM used 16.1/119 GB, torch GPU 2.9 GB
+[  1.6 min]   gptq 4b block 0: W_in | RAM used 16.1/119 GB, torch GPU 2.9 GB
+[  1.6 min]   gptq 4b block 0: W_out | RAM used 16.1/119 GB, torch GPU 2.9 GB
+[  1.7 min]   gptq 4b block 1: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  1.7 min]   gptq 4b block 1: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  1.7 min]   gptq 4b block 1: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  1.7 min]   gptq 4b block 1: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  1.7 min]   gptq 4b block 1: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  1.8 min]   gptq 4b block 2: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  1.8 min]   gptq 4b block 2: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  1.9 min]   gptq 4b block 2: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  1.9 min]   gptq 4b block 2: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  1.9 min]   gptq 4b block 2: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.0 min]   gptq 4b block 3: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  2.0 min]   gptq 4b block 3: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.0 min]   gptq 4b block 3: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.0 min]   gptq 4b block 3: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.1 min]   gptq 4b block 3: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.1 min]   gptq 4b block 4: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  2.2 min]   gptq 4b block 4: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.2 min]   gptq 4b block 4: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.2 min]   gptq 4b block 4: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.2 min]   gptq 4b block 4: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.3 min]   gptq 4b block 5: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  2.3 min]   gptq 4b block 5: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.3 min]   gptq 4b block 5: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.4 min]   gptq 4b block 5: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.4 min]   gptq 4b block 5: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.5 min]   gptq 4b block 6: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  2.5 min]   gptq 4b block 6: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.5 min]   gptq 4b block 6: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.5 min]   gptq 4b block 6: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.5 min]   gptq 4b block 6: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.6 min]   gptq 4b block 7: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  2.6 min]   gptq 4b block 7: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.6 min]   gptq 4b block 7: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.7 min]   gptq 4b block 7: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.7 min]   gptq 4b block 7: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.8 min]   gptq 4b block 8: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  2.8 min]   gptq 4b block 8: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.8 min]   gptq 4b block 8: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.8 min]   gptq 4b block 8: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.8 min]   gptq 4b block 8: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  2.9 min]   gptq 4b block 9: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  2.9 min]   gptq 4b block 9: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  3.0 min]   gptq 4b block 9: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  3.0 min]   gptq 4b block 9: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  3.0 min]   gptq 4b block 9: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  3.1 min]   gptq 4b block 10: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  3.1 min]   gptq 4b block 10: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  3.1 min]   gptq 4b block 10: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  3.1 min]   gptq 4b block 10: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  3.2 min]   gptq 4b block 10: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  3.3 min]   gptq 4b block 11: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  3.3 min]   gptq 4b block 11: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  3.3 min]   gptq 4b block 11: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  3.3 min]   gptq 4b block 11: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  3.3 min]   gptq 4b block 11: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  3.6 min] 4 bits  gptq             perplexity      41.43   lost 0.294   ghosts 6.44e-04   ( 125 s)
+[  3.6 min] start 4 bits gptq+margins | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[  3.6 min]   gptq+margins 4b block 0: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[  3.6 min]   gptq+margins 4b block 0: GPTQ QKV (768, 768) | RAM used 16.1/119 GB, torch GPU 2.8 GB
+[  3.6 min]   gptq+margins 4b block 0: W_O | RAM used 16.1/119 GB, torch GPU 2.9 GB
+[  3.6 min]   gptq+margins 4b block 0: W_in | RAM used 16.1/119 GB, torch GPU 2.9 GB
+[  3.7 min]   gptq+margins 4b block 0: W_out | RAM used 16.1/119 GB, torch GPU 2.9 GB
+[  3.7 min]   gptq+margins 4b block 1: collect QKV inputs | RAM used 16.1/119 GB, torch GPU 3.0 GB
+[  3.8 min]   gptq+margins 4b block 1: GPTQ QKV (768, 768) | RAM used 16.1/119 GB, torch GPU 2.9 GB
+[  3.8 min]   gptq+margins 4b block 1: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  3.8 min]   gptq+margins 4b block 1: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  3.8 min]   gptq+margins 4b block 1: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  3.9 min]   gptq+margins 4b block 2: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  3.9 min]   gptq+margins 4b block 2: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  3.9 min]   gptq+margins 4b block 2: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.0 min]   gptq+margins 4b block 2: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.0 min]   gptq+margins 4b block 2: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.1 min]   gptq+margins 4b block 3: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  4.1 min]   gptq+margins 4b block 3: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.1 min]   gptq+margins 4b block 3: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.1 min]   gptq+margins 4b block 3: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.1 min]   gptq+margins 4b block 3: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.2 min]   gptq+margins 4b block 4: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  4.2 min]   gptq+margins 4b block 4: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.2 min]   gptq+margins 4b block 4: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.3 min]   gptq+margins 4b block 4: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.3 min]   gptq+margins 4b block 4: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.4 min]   gptq+margins 4b block 5: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  4.4 min]   gptq+margins 4b block 5: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.4 min]   gptq+margins 4b block 5: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.4 min]   gptq+margins 4b block 5: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.4 min]   gptq+margins 4b block 5: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.5 min]   gptq+margins 4b block 6: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  4.5 min]   gptq+margins 4b block 6: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.6 min]   gptq+margins 4b block 6: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.6 min]   gptq+margins 4b block 6: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.6 min]   gptq+margins 4b block 6: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.7 min]   gptq+margins 4b block 7: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  4.7 min]   gptq+margins 4b block 7: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.7 min]   gptq+margins 4b block 7: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.7 min]   gptq+margins 4b block 7: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.8 min]   gptq+margins 4b block 7: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.8 min]   gptq+margins 4b block 8: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  4.9 min]   gptq+margins 4b block 8: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.9 min]   gptq+margins 4b block 8: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.9 min]   gptq+margins 4b block 8: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  4.9 min]   gptq+margins 4b block 8: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.0 min]   gptq+margins 4b block 9: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  5.0 min]   gptq+margins 4b block 9: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.0 min]   gptq+margins 4b block 9: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.0 min]   gptq+margins 4b block 9: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.1 min]   gptq+margins 4b block 9: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.2 min]   gptq+margins 4b block 10: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  5.2 min]   gptq+margins 4b block 10: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.2 min]   gptq+margins 4b block 10: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.2 min]   gptq+margins 4b block 10: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.2 min]   gptq+margins 4b block 10: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.3 min]   gptq+margins 4b block 11: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  5.3 min]   gptq+margins 4b block 11: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.3 min]   gptq+margins 4b block 11: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.4 min]   gptq+margins 4b block 11: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.4 min]   gptq+margins 4b block 11: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.6 min] 4 bits  gptq+margins     perplexity      42.43   lost 0.321   ghosts 6.36e-04   ( 123 s)
+[  5.6 min] start 4 bits gptq+on-margins | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[  5.7 min]   gptq+on-margins 4b block 0: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[  5.7 min]   gptq+on-margins 4b block 0: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[  5.7 min]   gptq+on-margins 4b block 0: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.7 min]   gptq+on-margins 4b block 0: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.7 min]   gptq+on-margins 4b block 0: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.8 min]   gptq+on-margins 4b block 1: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  5.8 min]   gptq+on-margins 4b block 1: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.8 min]   gptq+on-margins 4b block 1: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.9 min]   gptq+on-margins 4b block 1: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  5.9 min]   gptq+on-margins 4b block 1: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.0 min]   gptq+on-margins 4b block 2: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  6.0 min]   gptq+on-margins 4b block 2: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.0 min]   gptq+on-margins 4b block 2: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.0 min]   gptq+on-margins 4b block 2: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.0 min]   gptq+on-margins 4b block 2: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.1 min]   gptq+on-margins 4b block 3: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  6.1 min]   gptq+on-margins 4b block 3: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.1 min]   gptq+on-margins 4b block 3: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.2 min]   gptq+on-margins 4b block 3: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.2 min]   gptq+on-margins 4b block 3: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.3 min]   gptq+on-margins 4b block 4: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  6.3 min]   gptq+on-margins 4b block 4: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.3 min]   gptq+on-margins 4b block 4: W_O | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[  6.3 min]   gptq+on-margins 4b block 4: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.3 min]   gptq+on-margins 4b block 4: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.4 min]   gptq+on-margins 4b block 5: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  6.4 min]   gptq+on-margins 4b block 5: GPTQ QKV (768, 768) | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[  6.5 min]   gptq+on-margins 4b block 5: W_O | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[  6.5 min]   gptq+on-margins 4b block 5: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.5 min]   gptq+on-margins 4b block 5: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.6 min]   gptq+on-margins 4b block 6: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  6.6 min]   gptq+on-margins 4b block 6: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.6 min]   gptq+on-margins 4b block 6: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.6 min]   gptq+on-margins 4b block 6: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.7 min]   gptq+on-margins 4b block 6: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.7 min]   gptq+on-margins 4b block 7: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  6.7 min]   gptq+on-margins 4b block 7: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.8 min]   gptq+on-margins 4b block 7: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.8 min]   gptq+on-margins 4b block 7: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.8 min]   gptq+on-margins 4b block 7: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.9 min]   gptq+on-margins 4b block 8: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  6.9 min]   gptq+on-margins 4b block 8: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.9 min]   gptq+on-margins 4b block 8: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  6.9 min]   gptq+on-margins 4b block 8: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  7.0 min]   gptq+on-margins 4b block 8: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  7.0 min]   gptq+on-margins 4b block 9: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  7.1 min]   gptq+on-margins 4b block 9: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  7.1 min]   gptq+on-margins 4b block 9: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  7.1 min]   gptq+on-margins 4b block 9: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  7.1 min]   gptq+on-margins 4b block 9: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  7.2 min]   gptq+on-margins 4b block 10: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  7.2 min]   gptq+on-margins 4b block 10: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  7.2 min]   gptq+on-margins 4b block 10: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  7.2 min]   gptq+on-margins 4b block 10: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  7.3 min]   gptq+on-margins 4b block 10: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  7.4 min]   gptq+on-margins 4b block 11: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  7.4 min]   gptq+on-margins 4b block 11: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  7.4 min]   gptq+on-margins 4b block 11: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  7.4 min]   gptq+on-margins 4b block 11: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  7.4 min]   gptq+on-margins 4b block 11: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  7.7 min] 4 bits  gptq+on-margins  perplexity      41.64   lost 0.316   ghosts 6.20e-04   ( 122 s)
+[  7.7 min] start 4 bits gptq+shuffled | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[  7.7 min]   gptq+shuffled 4b block 0: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[  7.7 min]   gptq+shuffled 4b block 0: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[  7.7 min]   gptq+shuffled 4b block 0: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  7.7 min]   gptq+shuffled 4b block 0: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  7.8 min]   gptq+shuffled 4b block 0: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  7.8 min]   gptq+shuffled 4b block 1: collect QKV inputs | RAM used 16.3/119 GB, torch GPU 3.0 GB
+[  7.9 min]   gptq+shuffled 4b block 1: GPTQ QKV (768, 768) | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[  7.9 min]   gptq+shuffled 4b block 1: W_O | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[  7.9 min]   gptq+shuffled 4b block 1: W_in | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[  7.9 min]   gptq+shuffled 4b block 1: W_out | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[  8.0 min]   gptq+shuffled 4b block 2: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  8.0 min]   gptq+shuffled 4b block 2: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.0 min]   gptq+shuffled 4b block 2: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.0 min]   gptq+shuffled 4b block 2: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.1 min]   gptq+shuffled 4b block 2: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.2 min]   gptq+shuffled 4b block 3: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  8.2 min]   gptq+shuffled 4b block 3: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.2 min]   gptq+shuffled 4b block 3: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.2 min]   gptq+shuffled 4b block 3: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.2 min]   gptq+shuffled 4b block 3: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.3 min]   gptq+shuffled 4b block 4: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  8.3 min]   gptq+shuffled 4b block 4: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.3 min]   gptq+shuffled 4b block 4: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.4 min]   gptq+shuffled 4b block 4: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.4 min]   gptq+shuffled 4b block 4: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.5 min]   gptq+shuffled 4b block 5: collect QKV inputs | RAM used 16.3/119 GB, torch GPU 3.0 GB
+[  8.5 min]   gptq+shuffled 4b block 5: GPTQ QKV (768, 768) | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[  8.5 min]   gptq+shuffled 4b block 5: W_O | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[  8.5 min]   gptq+shuffled 4b block 5: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.5 min]   gptq+shuffled 4b block 5: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.6 min]   gptq+shuffled 4b block 6: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  8.6 min]   gptq+shuffled 4b block 6: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.6 min]   gptq+shuffled 4b block 6: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.7 min]   gptq+shuffled 4b block 6: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.7 min]   gptq+shuffled 4b block 6: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.8 min]   gptq+shuffled 4b block 7: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  8.8 min]   gptq+shuffled 4b block 7: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.8 min]   gptq+shuffled 4b block 7: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.8 min]   gptq+shuffled 4b block 7: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.8 min]   gptq+shuffled 4b block 7: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  8.9 min]   gptq+shuffled 4b block 8: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  8.9 min]   gptq+shuffled 4b block 8: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.0 min]   gptq+shuffled 4b block 8: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.0 min]   gptq+shuffled 4b block 8: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.0 min]   gptq+shuffled 4b block 8: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.1 min]   gptq+shuffled 4b block 9: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  9.1 min]   gptq+shuffled 4b block 9: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.1 min]   gptq+shuffled 4b block 9: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.1 min]   gptq+shuffled 4b block 9: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.2 min]   gptq+shuffled 4b block 9: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.2 min]   gptq+shuffled 4b block 10: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  9.2 min]   gptq+shuffled 4b block 10: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.3 min]   gptq+shuffled 4b block 10: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.3 min]   gptq+shuffled 4b block 10: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.3 min]   gptq+shuffled 4b block 10: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.4 min]   gptq+shuffled 4b block 11: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  9.4 min]   gptq+shuffled 4b block 11: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.4 min]   gptq+shuffled 4b block 11: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.4 min]   gptq+shuffled 4b block 11: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.5 min]   gptq+shuffled 4b block 11: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.7 min] 4 bits  gptq+shuffled    perplexity      40.55   lost 0.307   ghosts 5.97e-04   ( 122 s)
+[  9.7 min] start 4 bits gptq+gradient | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[  9.7 min]   gptq+gradient 4b block 0: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[  9.7 min]   gptq+gradient 4b block 0: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[  9.7 min]   gptq+gradient 4b block 0: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.8 min]   gptq+gradient 4b block 0: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.8 min]   gptq+gradient 4b block 0: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.9 min]   gptq+gradient 4b block 1: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[  9.9 min]   gptq+gradient 4b block 1: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.9 min]   gptq+gradient 4b block 1: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.9 min]   gptq+gradient 4b block 1: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[  9.9 min]   gptq+gradient 4b block 1: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.0 min]   gptq+gradient 4b block 2: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 10.0 min]   gptq+gradient 4b block 2: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.1 min]   gptq+gradient 4b block 2: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.1 min]   gptq+gradient 4b block 2: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.1 min]   gptq+gradient 4b block 2: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.2 min]   gptq+gradient 4b block 3: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 10.2 min]   gptq+gradient 4b block 3: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.2 min]   gptq+gradient 4b block 3: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.2 min]   gptq+gradient 4b block 3: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.3 min]   gptq+gradient 4b block 3: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.3 min]   gptq+gradient 4b block 4: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 10.4 min]   gptq+gradient 4b block 4: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.4 min]   gptq+gradient 4b block 4: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.4 min]   gptq+gradient 4b block 4: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.4 min]   gptq+gradient 4b block 4: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.5 min]   gptq+gradient 4b block 5: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 10.5 min]   gptq+gradient 4b block 5: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.5 min]   gptq+gradient 4b block 5: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.5 min]   gptq+gradient 4b block 5: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.6 min]   gptq+gradient 4b block 5: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.7 min]   gptq+gradient 4b block 6: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 10.7 min]   gptq+gradient 4b block 6: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.7 min]   gptq+gradient 4b block 6: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.7 min]   gptq+gradient 4b block 6: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.7 min]   gptq+gradient 4b block 6: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.8 min]   gptq+gradient 4b block 7: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 10.8 min]   gptq+gradient 4b block 7: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.8 min]   gptq+gradient 4b block 7: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.9 min]   gptq+gradient 4b block 7: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 10.9 min]   gptq+gradient 4b block 7: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 11.0 min]   gptq+gradient 4b block 8: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 11.0 min]   gptq+gradient 4b block 8: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 11.0 min]   gptq+gradient 4b block 8: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 11.0 min]   gptq+gradient 4b block 8: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 11.0 min]   gptq+gradient 4b block 8: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 11.1 min]   gptq+gradient 4b block 9: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 11.1 min]   gptq+gradient 4b block 9: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 11.2 min]   gptq+gradient 4b block 9: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 11.2 min]   gptq+gradient 4b block 9: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 11.2 min]   gptq+gradient 4b block 9: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 11.3 min]   gptq+gradient 4b block 10: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 11.3 min]   gptq+gradient 4b block 10: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 11.3 min]   gptq+gradient 4b block 10: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 11.3 min]   gptq+gradient 4b block 10: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 11.4 min]   gptq+gradient 4b block 10: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 11.4 min]   gptq+gradient 4b block 11: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 11.4 min]   gptq+gradient 4b block 11: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 11.5 min]   gptq+gradient 4b block 11: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 11.5 min]   gptq+gradient 4b block 11: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 11.5 min]   gptq+gradient 4b block 11: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 11.8 min] 4 bits  gptq+gradient    perplexity      41.64   lost 0.311   ghosts 6.48e-04   ( 123 s)
+[ 11.8 min] start 3 bits rtn | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[ 11.9 min] 3 bits  rtn              perplexity     780.53   lost 0.841   ghosts 1.23e-02   (  10 s)
+[ 11.9 min] start 3 bits gptq | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[ 11.9 min]   gptq 3b block 0: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[ 12.0 min]   gptq 3b block 0: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[ 12.0 min]   gptq 3b block 0: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.0 min]   gptq 3b block 0: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.0 min]   gptq 3b block 0: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.1 min]   gptq 3b block 1: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 12.1 min]   gptq 3b block 1: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.1 min]   gptq 3b block 1: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.2 min]   gptq 3b block 1: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.2 min]   gptq 3b block 1: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.3 min]   gptq 3b block 2: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 12.3 min]   gptq 3b block 2: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.3 min]   gptq 3b block 2: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.3 min]   gptq 3b block 2: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.3 min]   gptq 3b block 2: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.4 min]   gptq 3b block 3: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 12.4 min]   gptq 3b block 3: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.4 min]   gptq 3b block 3: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.5 min]   gptq 3b block 3: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.5 min]   gptq 3b block 3: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.6 min]   gptq 3b block 4: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 12.6 min]   gptq 3b block 4: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.6 min]   gptq 3b block 4: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.6 min]   gptq 3b block 4: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.7 min]   gptq 3b block 4: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.7 min]   gptq 3b block 5: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 12.7 min]   gptq 3b block 5: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.8 min]   gptq 3b block 5: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.8 min]   gptq 3b block 5: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.8 min]   gptq 3b block 5: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.9 min]   gptq 3b block 6: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 12.9 min]   gptq 3b block 6: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.9 min]   gptq 3b block 6: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 12.9 min]   gptq 3b block 6: W_in | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 13.0 min]   gptq 3b block 6: W_out | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 13.1 min]   gptq 3b block 7: collect QKV inputs | RAM used 16.3/119 GB, torch GPU 3.0 GB
+[ 13.1 min]   gptq 3b block 7: GPTQ QKV (768, 768) | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 13.1 min]   gptq 3b block 7: W_O | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 13.1 min]   gptq 3b block 7: W_in | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 13.1 min]   gptq 3b block 7: W_out | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 13.2 min]   gptq 3b block 8: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 13.2 min]   gptq 3b block 8: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 13.2 min]   gptq 3b block 8: W_O | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 13.3 min]   gptq 3b block 8: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 13.3 min]   gptq 3b block 8: W_out | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 13.4 min]   gptq 3b block 9: collect QKV inputs | RAM used 16.3/119 GB, torch GPU 3.0 GB
+[ 13.4 min]   gptq 3b block 9: GPTQ QKV (768, 768) | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 13.4 min]   gptq 3b block 9: W_O | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 13.4 min]   gptq 3b block 9: W_in | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 13.4 min]   gptq 3b block 9: W_out | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 13.5 min]   gptq 3b block 10: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 13.5 min]   gptq 3b block 10: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 13.6 min]   gptq 3b block 10: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 13.6 min]   gptq 3b block 10: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 13.6 min]   gptq 3b block 10: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 13.7 min]   gptq 3b block 11: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 13.7 min]   gptq 3b block 11: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 13.7 min]   gptq 3b block 11: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 13.7 min]   gptq 3b block 11: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 13.8 min]   gptq 3b block 11: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.0 min] 3 bits  gptq             perplexity      70.51   lost 0.528   ghosts 1.48e-03   ( 124 s)
+[ 14.0 min] start 3 bits gptq+margins | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[ 14.0 min]   gptq+margins 3b block 0: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[ 14.0 min]   gptq+margins 3b block 0: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[ 14.0 min]   gptq+margins 3b block 0: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.1 min]   gptq+margins 3b block 0: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.1 min]   gptq+margins 3b block 0: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.2 min]   gptq+margins 3b block 1: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 14.2 min]   gptq+margins 3b block 1: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.2 min]   gptq+margins 3b block 1: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.2 min]   gptq+margins 3b block 1: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.2 min]   gptq+margins 3b block 1: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.3 min]   gptq+margins 3b block 2: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 14.3 min]   gptq+margins 3b block 2: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.3 min]   gptq+margins 3b block 2: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.4 min]   gptq+margins 3b block 2: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.4 min]   gptq+margins 3b block 2: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.5 min]   gptq+margins 3b block 3: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 14.5 min]   gptq+margins 3b block 3: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.5 min]   gptq+margins 3b block 3: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.5 min]   gptq+margins 3b block 3: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.5 min]   gptq+margins 3b block 3: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.6 min]   gptq+margins 3b block 4: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 14.6 min]   gptq+margins 3b block 4: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.7 min]   gptq+margins 3b block 4: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.7 min]   gptq+margins 3b block 4: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.7 min]   gptq+margins 3b block 4: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.8 min]   gptq+margins 3b block 5: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 14.8 min]   gptq+margins 3b block 5: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.8 min]   gptq+margins 3b block 5: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.8 min]   gptq+margins 3b block 5: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.9 min]   gptq+margins 3b block 5: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 14.9 min]   gptq+margins 3b block 6: collect QKV inputs | RAM used 16.3/119 GB, torch GPU 3.0 GB
+[ 14.9 min]   gptq+margins 3b block 6: GPTQ QKV (768, 768) | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 15.0 min]   gptq+margins 3b block 6: W_O | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 15.0 min]   gptq+margins 3b block 6: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.0 min]   gptq+margins 3b block 6: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.1 min]   gptq+margins 3b block 7: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 15.1 min]   gptq+margins 3b block 7: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.1 min]   gptq+margins 3b block 7: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.1 min]   gptq+margins 3b block 7: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.2 min]   gptq+margins 3b block 7: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.3 min]   gptq+margins 3b block 8: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 15.3 min]   gptq+margins 3b block 8: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.3 min]   gptq+margins 3b block 8: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.3 min]   gptq+margins 3b block 8: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.3 min]   gptq+margins 3b block 8: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.4 min]   gptq+margins 3b block 9: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 15.4 min]   gptq+margins 3b block 9: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.4 min]   gptq+margins 3b block 9: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.5 min]   gptq+margins 3b block 9: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.5 min]   gptq+margins 3b block 9: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.6 min]   gptq+margins 3b block 10: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 15.6 min]   gptq+margins 3b block 10: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.6 min]   gptq+margins 3b block 10: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.6 min]   gptq+margins 3b block 10: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.6 min]   gptq+margins 3b block 10: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.7 min]   gptq+margins 3b block 11: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 15.7 min]   gptq+margins 3b block 11: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.7 min]   gptq+margins 3b block 11: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.8 min]   gptq+margins 3b block 11: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 15.8 min]   gptq+margins 3b block 11: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.0 min] 3 bits  gptq+margins     perplexity      78.24   lost 0.548   ghosts 1.52e-03   ( 122 s)
+[ 16.0 min] start 3 bits gptq+on-margins | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[ 16.1 min]   gptq+on-margins 3b block 0: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[ 16.1 min]   gptq+on-margins 3b block 0: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[ 16.1 min]   gptq+on-margins 3b block 0: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.1 min]   gptq+on-margins 3b block 0: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.1 min]   gptq+on-margins 3b block 0: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.2 min]   gptq+on-margins 3b block 1: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 16.2 min]   gptq+on-margins 3b block 1: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.2 min]   gptq+on-margins 3b block 1: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.3 min]   gptq+on-margins 3b block 1: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.3 min]   gptq+on-margins 3b block 1: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.4 min]   gptq+on-margins 3b block 2: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 16.4 min]   gptq+on-margins 3b block 2: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.4 min]   gptq+on-margins 3b block 2: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.4 min]   gptq+on-margins 3b block 2: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.4 min]   gptq+on-margins 3b block 2: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.5 min]   gptq+on-margins 3b block 3: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 16.5 min]   gptq+on-margins 3b block 3: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.5 min]   gptq+on-margins 3b block 3: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.6 min]   gptq+on-margins 3b block 3: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.6 min]   gptq+on-margins 3b block 3: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.7 min]   gptq+on-margins 3b block 4: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 16.7 min]   gptq+on-margins 3b block 4: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.7 min]   gptq+on-margins 3b block 4: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.7 min]   gptq+on-margins 3b block 4: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.7 min]   gptq+on-margins 3b block 4: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.8 min]   gptq+on-margins 3b block 5: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 16.8 min]   gptq+on-margins 3b block 5: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.9 min]   gptq+on-margins 3b block 5: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.9 min]   gptq+on-margins 3b block 5: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 16.9 min]   gptq+on-margins 3b block 5: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 17.0 min]   gptq+on-margins 3b block 6: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 17.0 min]   gptq+on-margins 3b block 6: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 17.0 min]   gptq+on-margins 3b block 6: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 17.0 min]   gptq+on-margins 3b block 6: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 17.1 min]   gptq+on-margins 3b block 6: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 17.1 min]   gptq+on-margins 3b block 7: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 17.1 min]   gptq+on-margins 3b block 7: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 17.2 min]   gptq+on-margins 3b block 7: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 17.2 min]   gptq+on-margins 3b block 7: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 17.2 min]   gptq+on-margins 3b block 7: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 17.3 min]   gptq+on-margins 3b block 8: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 17.3 min]   gptq+on-margins 3b block 8: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 17.3 min]   gptq+on-margins 3b block 8: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 17.3 min]   gptq+on-margins 3b block 8: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 17.4 min]   gptq+on-margins 3b block 8: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 17.4 min]   gptq+on-margins 3b block 9: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 17.5 min]   gptq+on-margins 3b block 9: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 17.5 min]   gptq+on-margins 3b block 9: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 17.5 min]   gptq+on-margins 3b block 9: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 17.5 min]   gptq+on-margins 3b block 9: W_out | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 17.6 min]   gptq+on-margins 3b block 10: collect QKV inputs | RAM used 16.3/119 GB, torch GPU 3.0 GB
+[ 17.6 min]   gptq+on-margins 3b block 10: GPTQ QKV (768, 768) | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 17.6 min]   gptq+on-margins 3b block 10: W_O | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 17.6 min]   gptq+on-margins 3b block 10: W_in | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 17.7 min]   gptq+on-margins 3b block 10: W_out | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 17.8 min]   gptq+on-margins 3b block 11: collect QKV inputs | RAM used 16.3/119 GB, torch GPU 3.0 GB
+[ 17.8 min]   gptq+on-margins 3b block 11: GPTQ QKV (768, 768) | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 17.8 min]   gptq+on-margins 3b block 11: W_O | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 17.8 min]   gptq+on-margins 3b block 11: W_in | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 17.8 min]   gptq+on-margins 3b block 11: W_out | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 18.1 min] 3 bits  gptq+on-margins  perplexity      71.03   lost 0.534   ghosts 1.48e-03   ( 122 s)
+[ 18.1 min] start 3 bits gptq+shuffled | RAM used 16.3/119 GB, torch GPU 2.8 GB
+[ 18.1 min]   gptq+shuffled 3b block 0: collect QKV inputs | RAM used 16.3/119 GB, torch GPU 2.8 GB
+[ 18.1 min]   gptq+shuffled 3b block 0: GPTQ QKV (768, 768) | RAM used 16.3/119 GB, torch GPU 2.8 GB
+[ 18.1 min]   gptq+shuffled 3b block 0: W_O | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 18.1 min]   gptq+shuffled 3b block 0: W_in | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 18.2 min]   gptq+shuffled 3b block 0: W_out | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 18.2 min]   gptq+shuffled 3b block 1: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 18.3 min]   gptq+shuffled 3b block 1: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 18.3 min]   gptq+shuffled 3b block 1: W_O | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 18.3 min]   gptq+shuffled 3b block 1: W_in | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 18.3 min]   gptq+shuffled 3b block 1: W_out | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 18.4 min]   gptq+shuffled 3b block 2: collect QKV inputs | RAM used 16.3/119 GB, torch GPU 3.0 GB
+[ 18.4 min]   gptq+shuffled 3b block 2: GPTQ QKV (768, 768) | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 18.4 min]   gptq+shuffled 3b block 2: W_O | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 18.4 min]   gptq+shuffled 3b block 2: W_in | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 18.5 min]   gptq+shuffled 3b block 2: W_out | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 18.6 min]   gptq+shuffled 3b block 3: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 18.6 min]   gptq+shuffled 3b block 3: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 18.6 min]   gptq+shuffled 3b block 3: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 18.6 min]   gptq+shuffled 3b block 3: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 18.6 min]   gptq+shuffled 3b block 3: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 18.7 min]   gptq+shuffled 3b block 4: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 18.7 min]   gptq+shuffled 3b block 4: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 18.7 min]   gptq+shuffled 3b block 4: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 18.8 min]   gptq+shuffled 3b block 4: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 18.8 min]   gptq+shuffled 3b block 4: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 18.9 min]   gptq+shuffled 3b block 5: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 18.9 min]   gptq+shuffled 3b block 5: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 18.9 min]   gptq+shuffled 3b block 5: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 18.9 min]   gptq+shuffled 3b block 5: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 18.9 min]   gptq+shuffled 3b block 5: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.0 min]   gptq+shuffled 3b block 6: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 19.0 min]   gptq+shuffled 3b block 6: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.0 min]   gptq+shuffled 3b block 6: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.1 min]   gptq+shuffled 3b block 6: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.1 min]   gptq+shuffled 3b block 6: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.2 min]   gptq+shuffled 3b block 7: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 19.2 min]   gptq+shuffled 3b block 7: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.2 min]   gptq+shuffled 3b block 7: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.2 min]   gptq+shuffled 3b block 7: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.2 min]   gptq+shuffled 3b block 7: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.3 min]   gptq+shuffled 3b block 8: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 19.3 min]   gptq+shuffled 3b block 8: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.4 min]   gptq+shuffled 3b block 8: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.4 min]   gptq+shuffled 3b block 8: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.4 min]   gptq+shuffled 3b block 8: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.5 min]   gptq+shuffled 3b block 9: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 19.5 min]   gptq+shuffled 3b block 9: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.5 min]   gptq+shuffled 3b block 9: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.5 min]   gptq+shuffled 3b block 9: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.5 min]   gptq+shuffled 3b block 9: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.6 min]   gptq+shuffled 3b block 10: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 19.6 min]   gptq+shuffled 3b block 10: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.7 min]   gptq+shuffled 3b block 10: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.7 min]   gptq+shuffled 3b block 10: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.7 min]   gptq+shuffled 3b block 10: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.8 min]   gptq+shuffled 3b block 11: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 19.8 min]   gptq+shuffled 3b block 11: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.8 min]   gptq+shuffled 3b block 11: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.8 min]   gptq+shuffled 3b block 11: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 19.9 min]   gptq+shuffled 3b block 11: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.1 min] 3 bits  gptq+shuffled    perplexity      69.16   lost 0.537   ghosts 1.44e-03   ( 122 s)
+[ 20.1 min] start 3 bits gptq+gradient | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[ 20.1 min]   gptq+gradient 3b block 0: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[ 20.1 min]   gptq+gradient 3b block 0: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.8 GB
+[ 20.1 min]   gptq+gradient 3b block 0: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.2 min]   gptq+gradient 3b block 0: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.2 min]   gptq+gradient 3b block 0: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.3 min]   gptq+gradient 3b block 1: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 20.3 min]   gptq+gradient 3b block 1: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.3 min]   gptq+gradient 3b block 1: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.3 min]   gptq+gradient 3b block 1: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.4 min]   gptq+gradient 3b block 1: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.4 min]   gptq+gradient 3b block 2: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 20.4 min]   gptq+gradient 3b block 2: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.5 min]   gptq+gradient 3b block 2: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.5 min]   gptq+gradient 3b block 2: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.5 min]   gptq+gradient 3b block 2: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.6 min]   gptq+gradient 3b block 3: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 20.6 min]   gptq+gradient 3b block 3: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.6 min]   gptq+gradient 3b block 3: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.6 min]   gptq+gradient 3b block 3: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.7 min]   gptq+gradient 3b block 3: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.8 min]   gptq+gradient 3b block 4: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 20.8 min]   gptq+gradient 3b block 4: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.8 min]   gptq+gradient 3b block 4: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.8 min]   gptq+gradient 3b block 4: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 20.8 min]   gptq+gradient 3b block 4: W_out | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 20.9 min]   gptq+gradient 3b block 5: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 20.9 min]   gptq+gradient 3b block 5: GPTQ QKV (768, 768) | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 20.9 min]   gptq+gradient 3b block 5: W_O | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 21.0 min]   gptq+gradient 3b block 5: W_in | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 21.0 min]   gptq+gradient 3b block 5: W_out | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 21.1 min]   gptq+gradient 3b block 6: collect QKV inputs | RAM used 16.3/119 GB, torch GPU 3.0 GB
+[ 21.1 min]   gptq+gradient 3b block 6: GPTQ QKV (768, 768) | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 21.1 min]   gptq+gradient 3b block 6: W_O | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 21.1 min]   gptq+gradient 3b block 6: W_in | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 21.1 min]   gptq+gradient 3b block 6: W_out | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 21.2 min]   gptq+gradient 3b block 7: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 21.2 min]   gptq+gradient 3b block 7: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 21.2 min]   gptq+gradient 3b block 7: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 21.3 min]   gptq+gradient 3b block 7: W_in | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 21.3 min]   gptq+gradient 3b block 7: W_out | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 21.4 min]   gptq+gradient 3b block 8: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 21.4 min]   gptq+gradient 3b block 8: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 21.4 min]   gptq+gradient 3b block 8: W_O | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 21.4 min]   gptq+gradient 3b block 8: W_in | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 21.4 min]   gptq+gradient 3b block 8: W_out | RAM used 16.3/119 GB, torch GPU 2.9 GB
+[ 21.5 min]   gptq+gradient 3b block 9: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 21.5 min]   gptq+gradient 3b block 9: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 21.6 min]   gptq+gradient 3b block 9: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 21.6 min]   gptq+gradient 3b block 9: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 21.6 min]   gptq+gradient 3b block 9: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 21.7 min]   gptq+gradient 3b block 10: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 21.7 min]   gptq+gradient 3b block 10: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 21.7 min]   gptq+gradient 3b block 10: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 21.7 min]   gptq+gradient 3b block 10: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 21.8 min]   gptq+gradient 3b block 10: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 21.8 min]   gptq+gradient 3b block 11: collect QKV inputs | RAM used 16.2/119 GB, torch GPU 3.0 GB
+[ 21.8 min]   gptq+gradient 3b block 11: GPTQ QKV (768, 768) | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 21.9 min]   gptq+gradient 3b block 11: W_O | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 21.9 min]   gptq+gradient 3b block 11: W_in | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 21.9 min]   gptq+gradient 3b block 11: W_out | RAM used 16.2/119 GB, torch GPU 2.9 GB
+[ 22.2 min] 3 bits  gptq+gradient    perplexity      70.40   lost 0.529   ghosts 1.68e-03   ( 123 s)
+[ 22.2 min] done

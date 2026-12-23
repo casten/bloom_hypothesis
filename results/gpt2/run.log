@@ -1,0 +1,155 @@
+== Sun Dec 20 07:30:48 PM PST 2026  mode=rocm  cores=32
+== GPU checks
+   crw-rw----+ 1 root render 226, 128 Dec 17 10:14 /dev/dri/renderD128
+   crw-rw----+ 1 root render 509,   0 Dec 17 10:14 /dev/kfd
+== installing AMD PyTorch for gfx1151 (a few GB)
+torch 2.15.0+rocm10.2.0 | GPU: AMD Radeon 8060S Graphics
+== Radeon GPU works
+== torch 2.15.0+rocm10.2.0
+== ready: transformer_lens  | torch 2.15.0+rocm10.2.0
+== running the notebook on rocm (CPU: roughly 15-40 min, GPU: a few min)
+[NbConvertApp] Converting notebook bloom_v4.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 490727 bytes to results/bloom_v4_results.ipynb
+volcano    feat   3121  held-out hit=0.89  present mean= 29.39  absent mean=0.171
+chess      feat  13593  held-out hit=0.61  present mean= 26.93  absent mean=0.106
+cheese     feat  19140  held-out hit=0.67  present mean= 24.55  absent mean=0.013
+violin     feat  13390  held-out hit=1.00  present mean= 20.02  absent mean=0.715
+rain       feat  21791  held-out hit=0.69  present mean= 38.24  absent mean=0.002
+dentist    feat  10649  held-out hit=0.69  present mean= 26.00  absent mean=0.034
+rocket     feat  15612  held-out hit=0.69  present mean= 32.88  absent mean=0.058
+bakery     feat  19422  held-out hit=0.17  present mean= 10.49  absent mean=0.021
+soccer     feat  21816  held-out hit=0.47  present mean= 21.18  absent mean=0.006
+spider     feat  17534  held-out hit=0.97  present mean= 39.53  absent mean=0.016
+piano      feat  23506  held-out hit=1.00  present mean= 10.29  absent mean=0.131
+submarine  feat   4027  held-out hit=0.17  present mean= 10.58  absent mean=0.000
+wedding    feat   5897  held-out hit=1.00  present mean= 51.15  absent mean=0.010
+tax        feat  23439  held-out hit=0.97  present mean= 45.09  absent mean=0.000
+dinosaur   feat   6586  held-out hit=0.83  present mean= 35.44  absent mean=0.008
+coffee     feat   9781  held-out hit=0.83  present mean= 39.76  absent mean=0.009
+surgery    feat  10293  held-out hit=0.81  present mean= 25.19  absent mean=0.027
+glacier    feat   1136  held-out hit=1.00  present mean= 16.90  absent mean=0.053
+knitting   feat  14562  held-out hit=1.00  present mean= 26.66  absent mean=0.211
+election   feat   6129  held-out hit=0.31  present mean= 12.14  absent mean=0.000
+bee        feat  22821  held-out hit=0.81  present mean= 35.76  absent mean=0.010
+train      feat  22421  held-out hit=0.97  present mean= 46.46  absent mean=0.000
+guitar     feat  18123  held-out hit=1.00  present mean= 40.44  absent mean=0.878
+desert     feat  23019  held-out hit=0.67  present mean= 27.09  absent mean=0.008
+library    feat  22321  held-out hit=0.69  present mean= 28.50  absent mean=0.001
+whale      feat  12824  held-out hit=1.00  present mean= 43.17  absent mean=0.000
+laptop     feat   1093  held-out hit=1.00  present mean= 48.27  absent mean=0.000
+tennis     feat  12242  held-out hit=1.00  present mean= 34.98  absent mean=0.489
+pirate     feat   1550  held-out hit=0.64  present mean= 26.31  absent mean=0.000
+mushroom   feat  23995  held-out hit=0.89  present mean= 23.84  absent mean=0.002
+
+Keeping 18 concepts. Browse features at https://www.neuronpedia.org/gpt2-small/8-res-jb/<feature>
+
+## 4. The main run
+load  0 done
+load  1 done
+load  2 done
+load  3 done
+load  4 done
+load  6 done
+load  8 done
+load 10 done
+load 13 done
+load 16 done
+load 17 done
+
+## 5. Threshold sweep
+threshold   30%: 0.0000  0.0069  0.0152  0.0204  0.0307  0.0419  0.0547  0.0625  0.0840  0.0933  0.1133
+threshold   10%: 0.0000  0.0222  0.0413  0.0598  0.0817  0.1117  0.1450  0.1642  0.2047  0.2350  0.2867
+threshold    5%: 0.0000  0.0255  0.0500  0.0707  0.0986  0.1339  0.1760  0.1913  0.2340  0.2600  0.3033
+threshold    1%: 0.0000  0.0314  0.0592  0.0840  0.1129  0.1558  0.1997  0.2171  0.2660  0.2933  0.3400
+threshold    0%: 0.0000  0.0327  0.0640  0.0876  0.1210  0.1642  0.2077  0.2313  0.2767  0.3050  0.3500
+[plot] results/plot01_cell11.png
+
+## 5b. Per-feature breakdown
+share of all false alarms (> 0), by feature:
+  guitar      20.6%   rate at top load 1.000
+  tennis      19.8%   rate at top load 1.000
+  violin      16.5%   rate at top load 1.000
+  volcano     14.4%   rate at top load 1.000
+  knitting    11.5%   rate at top load 0.462
+  glacier      6.0%   rate at top load 0.571
+  piano        5.4%   rate at top load 0.692
+  bee          4.0%   rate at top load 0.200
+  dinosaur     1.0%   rate at top load 0.067
+  spider       0.6%   rate at top load 0.000
+  mushroom     0.1%   rate at top load 0.053
+  whale        0.0%   rate at top load 0.043
+  wedding      0.0%   rate at top load 0.000
+  surgery      0.0%   rate at top load 0.000
+  coffee       0.0%   rate at top load 0.000
+  tax          0.0%   rate at top load 0.000
+  laptop       0.0%   rate at top load 0.000
+  train        0.0%   rate at top load 0.000
+[plot] results/plot02_cell13.png
+pooled rate without the top 3: [0.     0.0207 0.0336 0.0405 0.0621 0.0777 0.1084 0.1224 0.1462 0.1697
+ 0.1841]
+concentration (Gini, 0 = even, 1 = one feature): 0.67
+
+## 6. Hidden leakage: the pre-activation
+[plot] results/plot03_cell15.png
+mean pre-activation at load 0: -0.186   at load 17: +0.044   slope per concept: +0.0138
+The top tail reaches the cut-off: some ghosts get through at high load.
+[plot] results/plot04_cell15.png
+16/18 features rise above their own baseline at top load; median rise +0.108
+baseline margin below cut-off (load 0): coffee=-0.12 wedding=-0.12 laptop=-0.13 tennis=-0.13 whale=-0.13 tax=-0.14 ...
+
+## 7. Curve fits
+bloom     AIC=  21304.9  params=[ 0.0147  0.693  -0.0226]
+linear    AIC=  21413.9  params=[0.0253 0.    ]
+logistic  AIC=  21364.3  params=[  0.04   -19.4912  -2.1802]
+[plot] results/plot05_cell17.png
+Note: a plateau well below 1 means only some features can fire, which a single Bloom curve doesn't predict. Check 5b.
+
+## 8. Is leakage structured or random?
+encoder sim range (centred): [-0.042  0.091  0.194]
+decoder sim range (centred): [-0.038  0.077  0.261]
+corr(decoder sim, leakage) real:    +0.1535
+corr(similarity, leakage) real:     +0.0860
+corr(similarity, leakage) shuffled: +0.0015
+[plot] results/plot06_cell19.png
+
+present    -> leaks into   extra   enc sim
+piano      -> violin      +0.516   +0.118
+violin     -> guitar      +0.156   +0.086
+mushroom   -> volcano     +0.128   +0.208
+glacier    -> volcano     +0.122   +0.195
+volcano    -> glacier     +0.106   +0.195
+piano      -> guitar      +0.094   -0.016
+piano      -> tennis      +0.092   +0.091
+surgery    -> knitting    +0.077   +0.113
+whale      -> bee         +0.076   +0.150
+coffee     -> piano       +0.073   +0.013
+violin     -> tennis      +0.064   +0.134
+spider     -> knitting    +0.062   +0.086
+
+## 9. Property mixing: oily + hard → wax?
+target wax     -> feature 18001  (on mean 21.03)
+target candle  -> feature 6439  (on mean 18.60)
+target crayon  -> feature 2437  (on mean 72.39)
+target soap    -> feature 10703  (on mean 10.46)
+target cloud   -> feature 9417  (on mean 39.98)
+
+pre-activation (fraction of normal 'on' strength)
+target     neither      oily      hard      both   interaction [95% CI]
+wax         -0.236    +0.286    -0.019    +0.304   -0.198 [-0.254, -0.139]  <- sub-additive
+candle      -0.359    -0.364    -0.353    -0.358   -0.000 [-0.011, +0.011]
+crayon      -0.114    -0.119    -0.114    -0.116   +0.003 [-0.003, +0.009]
+soap        -0.645    +0.085    -0.627    +0.182   +0.079 [+0.015, +0.139]  <- conjunctive
+cloud       -0.193    -0.183    -0.149    -0.151   -0.012 [-0.024, -0.000]  <- sub-additive
+
+post-activation (fraction of normal 'on' strength)
+target     neither      oily      hard      both   interaction [95% CI]
+wax         +0.000    +0.286    +0.034    +0.305   -0.016 [-0.067, +0.033]
+candle      +0.000    +0.000    +0.000    +0.000   +0.000 [+0.000, +0.000]
+crayon      +0.000    +0.000    +0.000    +0.000   +0.000 [+0.000, +0.000]
+soap        +0.000    +0.175    +0.000    +0.233   +0.058 [+0.015, +0.100]  <- conjunctive
+cloud       +0.000    +0.000    +0.000    +0.000   +0.000 [+0.000, +0.000]
+[plot] results/plot07_cell21.png
+
+## Reading the results
+== done in 1 min. See results/summary.txt and results/*.png

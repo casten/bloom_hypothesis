@@ -1,0 +1,111 @@
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 148/148 [00:00<00:00, 9657.98it/s]
+
+Loaded pretrained model gpt2-small into HookedTransformer
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 148/148 [00:00<00:00, 12667.22it/s]
+
+Loaded pretrained model gpt2-small into HookedTransformer
+[  0.1 min] device cuda | 12 blocks | group size 128
+[  0.2 min] pile-10k: 40 calibration + 160 evaluation documents x 128 tokens
+[  0.2 min] helpers ready
+
+## A. GPT-2 margin map (same as v1)
+[  0.2 min]   blocks.0.hook_resid_pre      L0/token   15.8  off-but-within 5%: 0.0289  10%: 0.0493  20%: 0.0909
+[  0.3 min]   blocks.1.hook_resid_pre      L0/token   17.6  off-but-within 5%: 0.0061  10%: 0.0304  20%: 0.0765
+[  0.3 min]   blocks.2.hook_resid_pre      L0/token   21.3  off-but-within 5%: 0.0023  10%: 0.0166  20%: 0.0521
+[  0.4 min]   blocks.3.hook_resid_pre      L0/token   29.1  off-but-within 5%: 0.0004  10%: 0.0040  20%: 0.0213
+[  0.5 min]   blocks.4.hook_resid_pre      L0/token   37.7  off-but-within 5%: 0.0001  10%: 0.0008  20%: 0.0065
+[  0.5 min]   blocks.5.hook_resid_pre      L0/token   49.5  off-but-within 5%: 0.0001  10%: 0.0004  20%: 0.0024
+[  0.6 min]   blocks.6.hook_resid_pre      L0/token   56.8  off-but-within 5%: 0.0001  10%: 0.0003  20%: 0.0012
+[  0.7 min]   blocks.7.hook_resid_pre      L0/token   64.3  off-but-within 5%: 0.0002  10%: 0.0004  20%: 0.0010
+[  0.8 min]   blocks.8.hook_resid_pre      L0/token   71.7  off-but-within 5%: 0.0002  10%: 0.0004  20%: 0.0010
+[  0.9 min]   blocks.9.hook_resid_pre      L0/token   76.2  off-but-within 5%: 0.0002  10%: 0.0004  20%: 0.0009
+[  1.0 min]   blocks.10.hook_resid_pre     L0/token   57.7  off-but-within 5%: 0.0001  10%: 0.0003  20%: 0.0007
+[  1.2 min]   blocks.11.hook_resid_pre     L0/token   61.9  off-but-within 5%: 0.0002  10%: 0.0003  20%: 0.0008
+[  1.3 min]   blocks.11.hook_resid_post    L0/token   75.1  off-but-within 5%: 0.0002  10%: 0.0004  20%: 0.0009
+
+## B. Quantisation sweep (group-wise)
+[  1.3 min] clean loss 3.5561  (perplexity 35.03)
+[  1.5 min] 8 bits: perplexity     35.09 (loss +0.0018)  ghosts 5.33e-05  predicted 7.13e-05  misses 0.043
+[  1.7 min] 6 bits: perplexity     35.85 (loss +0.0231)  ghosts 3.50e-04  predicted 4.48e-04  misses 0.176
+[  1.9 min] 5 bits: perplexity     39.23 (loss +0.1132)  ghosts 3.56e-04  predicted 8.87e-04  misses 0.358
+[  2.0 min] 4 bits: perplexity     56.21 (loss +0.4730)  ghosts 1.21e-03  predicted 2.94e-03  misses 0.555
+[  2.2 min] 3 bits: perplexity    842.89 (loss +3.1807)  ghosts 8.57e-03  predicted 1.58e-02  misses 0.870
+[  2.4 min] 2 bits: perplexity   3724.10 (loss +4.6664)  ghosts 9.02e-01  predicted 7.97e-02  misses 0.201
+[plot] results/margins2/plot01_cell7.png
+
+## C. Which blocks are fragile, beyond depth?
+[  2.5 min] block  0 at 3 bits: loss +0.1655  ghosts 8.08e-02  predicted 3.21e-02  thin 0.0304  noise 1.541
+[  2.6 min] block  1 at 3 bits: loss +0.0442  ghosts 8.78e-03  predicted 7.23e-03  thin 0.0166  noise 1.025
+[  2.7 min] block  2 at 3 bits: loss +0.0843  ghosts 1.56e-03  predicted 2.90e-03  thin 0.0040  noise 1.247
+[  2.9 min] block  3 at 3 bits: loss +0.1004  ghosts 3.79e-04  predicted 1.36e-03  thin 0.0008  noise 1.644
+[  3.0 min] block  4 at 3 bits: loss +0.1046  ghosts 5.72e-04  predicted 1.17e-03  thin 0.0004  noise 1.791
+[  3.2 min] block  5 at 3 bits: loss +0.0951  ghosts 1.01e-03  predicted 1.26e-03  thin 0.0003  noise 1.444
+[  3.4 min] block  6 at 3 bits: loss +0.1037  ghosts 1.04e-03  predicted 1.49e-03  thin 0.0004  noise 1.629
+[  3.6 min] block  7 at 3 bits: loss +0.0920  ghosts 4.11e-04  predicted 1.36e-03  thin 0.0004  noise 1.802
+[  3.8 min] block  8 at 3 bits: loss +0.1039  ghosts 1.66e-03  predicted 1.60e-03  thin 0.0004  noise 1.757
+[  4.0 min] block  9 at 3 bits: loss +0.0558  ghosts 8.30e-04  predicted 9.78e-04  thin 0.0003  noise 2.002
+[  4.2 min] block 10 at 3 bits: loss +0.0768  ghosts 1.40e-03  predicted 1.21e-03  thin 0.0003  noise 2.633
+[  4.4 min] block 11 at 3 bits: loss +0.1951  ghosts 2.91e-03  predicted 2.80e-03  thin 0.0004  noise 6.318
+
+predictor                  Spearman  (p)      partial, depth removed
+margin-based prediction    +0.22   (0.484)   +0.28
+margin thinness alone      +0.23   (0.471)   +0.36
+noise size alone           +0.22   (0.499)   +0.35
+actual ghost rate          +0.16   (0.618)   +0.17
+earliness (-depth)         -0.04   (0.897)   +nan
+
+## D. Allocations at equal budgets
+margin-guided  order (most fragile first): [0, 1, 2, 11, 8, 6, 7, 3, 5, 10, 4, 9]
+thinness-only  order (most fragile first): [0, 1, 2, 3, 8, 11, 7, 4, 6, 5, 10, 9]
+early-first    order (most fragile first): [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+late-first     order (most fragile first): [11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0]
+oracle         order (most fragile first): [11, 0, 4, 8, 6, 3, 5, 7, 2, 10, 9, 1]
+reversed       order (most fragile first): [9, 4, 10, 5, 3, 7, 6, 8, 11, 2, 1, 0]
+[  5.1 min] budget 3.0 bits/weight:  early-first 814.2  uniform 842.9  thinness-only 1326.9  margin-guided 1651.5  oracle 2821.9  late-first 3307.6  reversed 3670.7  random (mean of 5) 6497.7
+[  5.7 min] budget 3.5 bits/weight:  thinness-only 158.4  early-first 158.4  margin-guided 161.0  oracle 225.7  random (mean of 5) 319.0  late-first 513.6  reversed 519.7
+[  6.7 min] budget 4.0 bits/weight:  uniform 56.2  thinness-only 93.5  early-first 94.2  margin-guided 105.1  oracle 127.6  random (mean of 5) 184.2  reversed 379.6  late-first 428.4
+
+perplexity (clean 35.03)
+allocation                 3.0       3.5       4.0
+oracle                 2821.92    225.74    127.60
+margin-guided          1651.47    161.04    105.12
+thinness-only          1326.89    158.39     93.47
+early-first             814.19    158.39     94.16
+uniform                 842.89         -     56.21
+random (mean of 5)     6497.67    318.99    184.17
+late-first             3307.55    513.63    428.39
+reversed               3670.71    519.66    379.62
+[plot] results/margins2/plot02_cell11.png
+
+## E. Gemma 2 2B margin map
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 288/288 [00:00<00:00, 21787.02it/s]
+
+Loaded pretrained model gemma-2-2b into HookedTransformer
+[  6.9 min] Gemma: 160 documents, layers [0, 3, 6, 9, 12, 15, 18, 21, 24]
+[  7.1 min]   blocks.0.hook_resid_post     L0/token  117.4  off-but-within 5%: 0.0005  10%: 0.0020  20%: 0.0111
+[  7.6 min]   blocks.3.hook_resid_post     L0/token   67.1  off-but-within 5%: 0.0003  10%: 0.0008  20%: 0.0035
+[  8.5 min]   blocks.6.hook_resid_post     L0/token   77.7  off-but-within 5%: 0.0003  10%: 0.0008  20%: 0.0025
+[  9.6 min]   blocks.9.hook_resid_post     L0/token   79.1  off-but-within 5%: 0.0003  10%: 0.0008  20%: 0.0021
+[ 11.2 min]   blocks.12.hook_resid_post    L0/token   84.9  off-but-within 5%: 0.0003  10%: 0.0008  20%: 0.0020
+[ 13.0 min]   blocks.15.hook_resid_post    L0/token   77.3  off-but-within 5%: 0.0003  10%: 0.0007  20%: 0.0018
+[ 15.2 min]   blocks.18.hook_resid_post    L0/token   74.7  off-but-within 5%: 0.0003  10%: 0.0007  20%: 0.0021
+[ 17.7 min]   blocks.21.hook_resid_post    L0/token   73.8  off-but-within 5%: 0.0003  10%: 0.0008  20%: 0.0023
+[ 20.0 min]   blocks.24.hook_resid_post    L0/token   76.0  off-but-within 5%: 0.0004  10%: 0.0008  20%: 0.0022
+[plot] results/margins2/plot03_cell13.png
+
+within 10% of firing, by relative depth
+  depth 0.04: Gemma 0.0020   GPT-2 (SAE 0) 0.0493
+  depth 0.15: Gemma 0.0008   GPT-2 (SAE 2) 0.0166
+  depth 0.27: Gemma 0.0008   GPT-2 (SAE 3) 0.0040
+  depth 0.38: Gemma 0.0008   GPT-2 (SAE 5) 0.0004
+  depth 0.50: Gemma 0.0008   GPT-2 (SAE 6) 0.0003
+  depth 0.62: Gemma 0.0007   GPT-2 (SAE 7) 0.0004
+  depth 0.73: Gemma 0.0007   GPT-2 (SAE 9) 0.0004
+  depth 0.85: Gemma 0.0008   GPT-2 (SAE 10) 0.0003
+  depth 0.96: Gemma 0.0008   GPT-2 (SAE 12) 0.0004
+[ 20.0 min] done
+
+## Reading the results
